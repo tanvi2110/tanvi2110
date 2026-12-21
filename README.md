@@ -73,40 +73,39 @@
 </div>
 
 ---
-
 <a id="observatory-data"></a>
-
 ## OBSERVATORY DATA
 
 <div align="center">
 
-<sub>GITHUB ANALYTICS // LIVE PROFILE DATA</sub>
+<sub>GITHUB ANALYTICS // AUTOMATED PROFILE TELEMETRY</sub>
 
 <br/><br/>
 
 <img
-src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=080B1A&title_color=B9A5FF&icon_color=8EDFFF&text_color=DDE7FF&rank_icon=github"
-width="49%"
-alt="GitHub statistics"
+  src="./assets/observatory/stats.svg"
+  width="49%"
+  alt="GitHub statistics"
 />
-
 <img
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanvi2110&layout=compact&hide_border=true&bg_color=080B1A&title_color=B9A5FF&text_color=DDE7FF"
-width="49%"
-alt="Most used programming languages"
+  src="./assets/observatory/top-langs.svg"
+  width="49%"
+  alt="Most used programming languages"
 />
 
 <br/><br/>
 
 <img
-src="https://streak-stats.demolab.com?user=tanvi2110&hide_border=true&background=080B1A&ring=8EDFFF&fire=B9A5FF&currStreakLabel=B9A5FF&sideLabels=DDE7FF&dates=8495B5&currStreakNum=FFFFFF&sideNums=FFFFFF"
-width="75%"
-alt="GitHub contribution streak"
+  src="https://streak-stats.demolab.com?user=tanvi2110&hide_border=true&background=080B1A&ring=8EDFFF&fire=B9A5FF&currStreakLabel=B9A5FF&sideLabels=DDE7FF&dates=8495B5&currStreakNum=FFFFFF&sideNums=FFFFFF"
+  width="75%"
+  alt="GitHub contribution streak"
 />
+
+<br/>
+
+<sub>DATA SOURCE: GITHUB API // REFRESH CYCLE: 6 HOURS</sub>
 
 </div>
-
----
 
 ## CONTRIBUTION ORBIT
 
