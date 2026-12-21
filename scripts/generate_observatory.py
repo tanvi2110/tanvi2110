@@ -1,13 +1,28 @@
 
-import os
-import html
-from datetime import date, timedelta
+# Copyright 2026 Tanvi Dhandhaliya
+# SPDX-License-Identifier: Apache-2.0
 
-# Keep your existing imports and API/helper functions from your file.
-# The following assumes these are already defined:
-# OUTPUT, TODAY, START_DATE, LANGUAGE_COLORS
-# api_request(), fetch_contributions()
-# fetch_activity_metrics(), fetch_repository_data()
+import os
+import json
+import html
+import urllib.request
+
+from pathlib import Path
+from datetime import datetime, timedelta, timezone, date
+
+
+# ============================================================
+# CONFIGURATION
+# ============================================================
+
+USERNAME = "tanvi2110"
+TOKEN = os.environ["GH_TOKEN"]
+
+TODAY = datetime.now(timezone.utc).date()
+START_DATE = TODAY - timedelta(days=364)
+
+OUTPUT = Path("dist")
+OUTPUT.mkdir(exist_ok=True)
 
 SPACE_COLORS = {
     "background": "#070B1F",
@@ -21,6 +36,249 @@ SPACE_COLORS = {
     "lavender": "#A78BFA",
 }
 
+LANGUAGE_COLORS = {
+    "Python": "#67D5FF",
+    "Java": "#A78BFA",
+    "JavaScript": "#F4D36A",
+    "TypeScript": "#6B9EFF",
+    "HTML": "#F08B70",
+    "CSS": "#B58BFA",
+    "C": "#8FC9D9",
+    "C++": "#9B9BFA",
+    "C#": "#B58BFA",
+    "PHP": "#A78BFA",
+    "Go": "#67D5FF",
+    "Rust": "#D99B78",
+    "Shell": "#91C9A7",
+    "Dart": "#67C8D8",
+}
+
+
+# ============================================================
+# GITHUB GRAPHQL
+# ============================================================
+
+CONTRIBUTION_QUERY = """
+query($login: String!, $from: DateTime!, $to: DateTime!) {
+  user(login: $login) {
+    contributionsCollection(from: $from, to: $to) {
+      restrictedContributionsCount
+      hasAnyRestrictedContributions
+      totalCommitContributions
+      totalIssueContributions
+      totalPullRequestContributions
+      totalPullRequestReviewContributions
+
+      contributionCalendar {
+        totalContributions
+
+        weeks {
+          contributionDays {
+            date
+            contributionCount
+          }
+        }
+      }
+    }
+  }
+}
+"""
+
+
+REPOSITORY_QUERY = """
+query($login: String!) {
+  user(login: $login) {
+    repositories(
+      first: 100
+      ownerAffiliations: OWNER
+      privacy: PUBLIC
+      isFork: false
+      orderBy: {field: UPDATED_AT, direction: DESC}
+    ) {
+      totalCount
+
+      nodes {
+        stargazerCount
+
+        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+          edges {
+            size
+            node {
+              name
+            }
+          }
+        }
+      }
+    }
+  }
+}
+"""
+
+
+def api_request(query, variables):
+    payload = json.dumps({
+        "query": query,
+        "variables": variables
+    }).encode()
+
+    request = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {TOKEN}",
+            "Content-Type": "application/json",
+            "User-Agent": "Tanvi-Observatory"
+        }
+    )
+
+    with urllib.request.urlopen(request, timeout=30) as response:
+        result = json.loads(response.read())
+
+    if "errors" in result:
+        raise RuntimeError(
+            f"GitHub GraphQL error: {result['errors']}"
+        )
+
+    user = result.get("data", {}).get("user")
+
+    if not user:
+        raise RuntimeError("GitHub user data was not returned.")
+
+    return user
+
+
+# ============================================================
+# CONTRIBUTION DATA
+# ============================================================
+
+def fetch_contributions():
+    start = f"{START_DATE.isoformat()}T00:00:00Z"
+    end = f"{TODAY.isoformat()}T23:59:59Z"
+
+    user = api_request(
+        CONTRIBUTION_QUERY,
+        {
+            "login": USERNAME,
+            "from": start,
+            "to": end
+        }
+    )
+
+    collection = user["contributionsCollection"]
+    calendar = collection["contributionCalendar"]
+
+    days = []
+
+    for week in calendar["weeks"]:
+        for day in week["contributionDays"]:
+            day_date = date.fromisoformat(day["date"])
+
+            if START_DATE <= day_date <= TODAY:
+                days.append({
+                    "date": day["date"],
+                    "count": day["contributionCount"]
+                })
+
+    days.sort(key=lambda item: item["date"])
+
+    if not days:
+        raise RuntimeError(
+            "GitHub returned an empty contribution calendar."
+        )
+
+    daily_total = sum(day["count"] for day in days)
+    calendar_total = calendar["totalContributions"]
+
+    print("\n--- GITHUB CONTRIBUTION DIAGNOSTICS ---")
+    print(f"Calendar total: {calendar_total}")
+    print(f"Sum of daily contributions: {daily_total}")
+    print(
+        "Private/restricted contributions:",
+        collection["restrictedContributionsCount"]
+    )
+    print(
+        "Has restricted contributions:",
+        collection["hasAnyRestrictedContributions"]
+    )
+    print(
+        "Commit contributions:",
+        collection["totalCommitContributions"]
+    )
+    print(
+        "Issue contributions:",
+        collection["totalIssueContributions"]
+    )
+    print(
+        "Pull request contributions:",
+        collection["totalPullRequestContributions"]
+    )
+    print(
+        "Review contributions:",
+        collection["totalPullRequestReviewContributions"]
+    )
+    print("----------------------------------------\n")
+
+    if daily_total != calendar_total:
+        raise RuntimeError(
+            f"Daily total ({daily_total}) does not match "
+            f"GitHub calendar total ({calendar_total})."
+        )
+
+    return days, calendar_total
+
+
+def fetch_activity_metrics():
+    start = f"{START_DATE.isoformat()}T00:00:00Z"
+    end = f"{TODAY.isoformat()}T23:59:59Z"
+
+    user = api_request(
+        CONTRIBUTION_QUERY,
+        {
+            "login": USERNAME,
+            "from": start,
+            "to": end
+        }
+    )
+
+    return user["contributionsCollection"]
+
+
+# ============================================================
+# REPOSITORY AND LANGUAGE DATA
+# ============================================================
+
+def fetch_repository_data():
+    user = api_request(
+        REPOSITORY_QUERY,
+        {"login": USERNAME}
+    )
+
+    repository_data = user["repositories"]
+
+    stars = 0
+    languages = {}
+
+    for repository in repository_data["nodes"]:
+        stars += repository["stargazerCount"]
+
+        for edge in repository["languages"]["edges"]:
+            language = edge["node"]["name"]
+            size = edge["size"]
+
+            languages[language] = (
+                languages.get(language, 0) + size
+            )
+
+    return {
+        "stars": stars,
+        "repositories": repository_data["totalCount"],
+        "languages": languages
+    }
+
+
+# ============================================================
+# SVG HELPERS
+# ============================================================
 
 def svg_start(width, height, title, subtitle):
     return [
@@ -35,13 +293,17 @@ def svg_start(width, height, title, subtitle):
             <stop offset="0%" stop-color="#070B1F"/>
             <stop offset="100%" stop-color="#111A35"/>
           </linearGradient>
+
           <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
             <stop offset="0%" stop-color="#67D5FF"/>
             <stop offset="100%" stop-color="#A78BFA"/>
           </linearGradient>
         </defs>
         """,
-        '<rect width="100%" height="100%" rx="12" fill="url(#background)" stroke="#263455"/>',
+        (
+            '<rect width="100%" height="100%" rx="12" '
+            'fill="url(#background)" stroke="#263455"/>'
+        ),
         (
             f'<text x="25" y="34" fill="#EAF2FF" font-size="17" '
             f'font-family="Arial, sans-serif" font-weight="600">'
@@ -62,12 +324,23 @@ def svg_end(elements):
 
 def write_svg(filename, elements):
     path = OUTPUT / filename
-    path.write_text(svg_end(elements), encoding="utf-8")
+
+    path.write_text(
+        svg_end(elements),
+        encoding="utf-8"
+    )
+
     print(f"Generated {path}")
 
 
+# ============================================================
+# GITHUB STATS CARD
+# ============================================================
+
 def generate_stats(metrics, repositories):
-    contributions = metrics["contributionCalendar"]["totalContributions"]
+    contributions = (
+        metrics["contributionCalendar"]["totalContributions"]
+    )
 
     cards = [
         ("Total Contributions", contributions),
@@ -111,6 +384,10 @@ def generate_stats(metrics, repositories):
     write_svg("stats.svg", svg)
 
 
+# ============================================================
+# LANGUAGE CARD
+# ============================================================
+
 def generate_languages(repositories):
     languages = repositories["languages"]
     total_bytes = sum(languages.values())
@@ -144,12 +421,16 @@ def generate_languages(repositories):
         for language, amount in ranked:
             percentage = amount / total_bytes
             segment_width = bar_width * percentage
-            color = LANGUAGE_COLORS.get(language, "#A78BFA")
+
+            color = LANGUAGE_COLORS.get(
+                language,
+                "#A78BFA"
+            )
 
             svg.append(
                 f'<rect x="{current_x:.2f}" y="{bar_y}" '
-                f'width="{segment_width:.2f}" height="{bar_height}" '
-                f'fill="{color}"/>'
+                f'width="{segment_width:.2f}" '
+                f'height="{bar_height}" fill="{color}"/>'
             )
 
             current_x += segment_width
@@ -162,7 +443,11 @@ def generate_languages(repositories):
 
         for (language, amount), (x, y) in zip(ranked, positions):
             percentage = amount / total_bytes * 100
-            color = LANGUAGE_COLORS.get(language, "#A78BFA")
+
+            color = LANGUAGE_COLORS.get(
+                language,
+                "#A78BFA"
+            )
 
             svg.extend([
                 (
@@ -184,6 +469,10 @@ def generate_languages(repositories):
 
     write_svg("top-langs.svg", svg)
 
+
+# ============================================================
+# STREAK CALCULATION
+# ============================================================
 
 def calculate_streaks(days):
     active_dates = {
@@ -209,6 +498,7 @@ def calculate_streaks(days):
 
     if TODAY in active_dates:
         current_date = TODAY
+
     elif TODAY - timedelta(days=1) in active_dates:
         current_date = TODAY - timedelta(days=1)
 
@@ -220,6 +510,10 @@ def calculate_streaks(days):
 
     return current, longest
 
+
+# ============================================================
+# STREAK CARD
+# ============================================================
 
 def generate_streak(days, total):
     current, longest = calculate_streaks(days)
@@ -248,12 +542,14 @@ def generate_streak(days, total):
         svg.extend([
             (
                 f'<text x="{x}" y="112" fill="#9AAACB" '
-                f'text-anchor="middle" font-family="Arial, sans-serif" '
+                f'text-anchor="middle" '
+                f'font-family="Arial, sans-serif" '
                 f'font-size="11">{label}</text>'
             ),
             (
                 f'<text x="{x}" y="145" fill="#A78BFA" '
-                f'text-anchor="middle" font-family="Arial, sans-serif" '
+                f'text-anchor="middle" '
+                f'font-family="Arial, sans-serif" '
                 f'font-size="27" font-weight="600">{value:,}</text>'
             ),
         ])
@@ -261,14 +557,22 @@ def generate_streak(days, total):
     write_svg("streak.svg", svg)
 
 
+# ============================================================
+# MAIN
+# ============================================================
+
 def main():
     print("Fetching GitHub contribution calendar...")
+
     days, total = fetch_contributions()
 
     print("Fetching contribution categories...")
+
     metrics = fetch_activity_metrics()
 
-    api_total = metrics["contributionCalendar"]["totalContributions"]
+    api_total = (
+        metrics["contributionCalendar"]["totalContributions"]
+    )
 
     if total != api_total:
         raise RuntimeError(
@@ -277,6 +581,7 @@ def main():
         )
 
     print("Fetching public repository and language data...")
+
     repositories = fetch_repository_data()
 
     generate_stats(metrics, repositories)
