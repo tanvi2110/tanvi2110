@@ -15,16 +15,16 @@
 <rect width="100%" height="100%" rx="12" fill="url(#background)" stroke="#263455"/>
 <text x="25" y="34" fill="#EAF2FF" font-size="17" font-family="Arial, sans-serif" font-weight="600">Most Used Languages</text>
 <text x="25" y="55" fill="#9AAACB" font-size="10" font-family="Arial, sans-serif">Language distribution // Owned public repositories</text>
-<rect x="25.00" y="76" width="437.48" height="10" fill="#67D5FF"/>
-<rect x="462.48" y="76" width="27.87" height="10" fill="#A78BFA"/>
-<rect x="490.34" y="76" width="4.66" height="10" fill="#A78BFA"/>
+<rect x="25.00" y="76" width="440.41" height="10" fill="#67D5FF"/>
+<rect x="465.41" y="76" width="25.36" height="10" fill="#A78BFA"/>
+<rect x="490.76" y="76" width="4.24" height="10" fill="#A78BFA"/>
 <circle cx="30" cy="111" r="4" fill="#67D5FF"/>
 <text x="42" y="115" fill="#DCE8FF" font-family="Arial, sans-serif" font-size="11">Python</text>
-<text x="245" y="115" fill="#9AAACB" text-anchor="end" font-family="Arial, sans-serif" font-size="10">93.1%</text>
+<text x="245" y="115" fill="#9AAACB" text-anchor="end" font-family="Arial, sans-serif" font-size="10">93.7%</text>
 <circle cx="275" cy="111" r="4" fill="#A78BFA"/>
 <text x="287" y="115" fill="#DCE8FF" font-family="Arial, sans-serif" font-size="11">Java</text>
-<text x="490" y="115" fill="#9AAACB" text-anchor="end" font-family="Arial, sans-serif" font-size="10">5.9%</text>
+<text x="490" y="115" fill="#9AAACB" text-anchor="end" font-family="Arial, sans-serif" font-size="10">5.4%</text>
 <circle cx="30" cy="151" r="4" fill="#A78BFA"/>
 <text x="42" y="155" fill="#DCE8FF" font-family="Arial, sans-serif" font-size="11">Dockerfile</text>
-<text x="245" y="155" fill="#9AAACB" text-anchor="end" font-family="Arial, sans-serif" font-size="10">1.0%</text>
+<text x="245" y="155" fill="#9AAACB" text-anchor="end" font-family="Arial, sans-serif" font-size="10">0.9%</text>
 </svg>
