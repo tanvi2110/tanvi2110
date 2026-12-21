@@ -99,11 +99,11 @@
 
 <div align="center">
 
-<sub>TRACKING EVERY CONTRIBUTION // ORBIT IN PROGRESS</sub>
+<sub>CELESTIAL ACTIVITY MAP // UPDATED DAILY</sub>
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/tanvi2110/tanvi2110/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/tanvi2110/tanvi2110/output/contribution-orbit.svg" alt="Custom celestial contribution calendar" width="100%"/>
 
 </div>
 
