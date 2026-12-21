@@ -85,12 +85,12 @@
 <br/><br/>
 
 <img
-src="https://github-readme-stats.vercel.app/api/top-langs?username=tanvi2110&show_icons=true&theme=dark&locale=en&layout=compact"
+src="https://raw.githubusercontent.com/tanvi2110/tanvi2110/main/assets/observatory/top-langs.svg"
 width="49%"
 alt="Top Languages"
 />
 <img
-src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&locale=en"
+src="https://raw.githubusercontent.com/tanvi2110/tanvi2110/main/assets/observatory/stats.svg"
 width="49%"
 alt="GitHub Statistics"
 />
@@ -98,14 +98,14 @@ alt="GitHub Statistics"
 <br/><br/>
 
 <img
-src="https://github-readme-streak-stats.herokuapp.com/?user=tanvi2110&"
+src="https://raw.githubusercontent.com/tanvi2110/tanvi2110/main/assets/observatory/streak.svg"
 width="75%"
 alt="GitHub Contribution Streak"
 />
 
 <br/>
 
-<sub>DATA SOURCE: GITHUB PROFILE // AUTOMATICALLY UPDATED</sub>
+<sub>DATA SOURCE: GITHUB GRAPHQL API // AUTOMATICALLY UPDATED EVERY 6 HOURS</sub>
 
 </div>
 
