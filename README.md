@@ -14,8 +14,8 @@
 <img src="https://img.shields.io/badge/STATUS-BUILDING%20%26%20LEARNING-193D3A?style=for-the-badge&logo=statuspage&logoColor=9CEBDD"/>
 <img src="https://img.shields.io/badge/FOCUS-BACKEND%20%2B%20DEVOPS-292044?style=for-the-badge&logo=github&logoColor=CDB8FF"/>
 
-<img src="https://img.shields.io/badge/PUBLIC%20REPOSITORIES-LIVE-15283E?style=for-the-badge&logo=github&logoColor=9DE8FF" alt="Public repositories"/>
-<img src="https://img.shields.io/badge/STARS%20EARNED-SEE%20ANALYTICS-25203D?style=for-the-badge&logo=github&logoColor=D4B9FF"/>
+<img src="https://img.shields.io/badge/PUBLIC%20REPOSITORIES-LIVE-15283E?style=for-the-badge&logo=github&logoColor=9DE8FF"/>
+<img src="https://img.shields.io/badge/STARS%20EARNED-VIEW%20BELOW-25203D?style=for-the-badge&logo=github&logoColor=D4B9FF"/>
 
 </div>
 
@@ -35,18 +35,15 @@
 <a href="#tech-matrix">
 <img src="https://img.shields.io/badge/02-SKILLS-211B38?style=for-the-badge&logo=codefactor&logoColor=CBB5FF"/>
 </a>
-<a href="#certifications">
-<img src="https://img.shields.io/badge/03-CERTIFICATIONS-211B38?style=for-the-badge&logo=google-scholar&logoColor=CBB5FF"/>
-</a>
-<a href="#contact">
-<img src="https://img.shields.io/badge/04-CONTACT-14302D?style=for-the-badge&logo=gmail&logoColor=9DEBDD"/>
+<a href="#contribution-matrix">
+<img src="https://img.shields.io/badge/03-ACTIVITY-211B38?style=for-the-badge&logo=githubactions&logoColor=CBB5FF"/>
 </a>
 
 </div>
 
 ---
 
-## ◈  SYSTEM PROFILE
+## ◈ SYSTEM PROFILE
 
 ```yaml
 name: Tanvi Dhandhaliya
@@ -71,11 +68,71 @@ philosophy: "Build. Automate. Improve."
 
 I'm an Information Technology undergraduate interested in engineering reliable backend systems and exploring cloud infrastructure.
 
-I enjoy working with development tools, building API-driven applications, experimenting with AI automation and understanding how modern applications are deployed and maintained.
+I enjoy building API-driven applications, experimenting with AI automation and understanding how modern applications are deployed and maintained.
+
+---
+
+## ◈ SELECTED SYSTEMS
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / AGRIFLOW
+
+AI-powered agricultural recommendation system with a Java backend and a separate Python ML service.
+
+`JAVA` `SPRING BOOT` `FASTAPI` `POSTGRESQL` `DOCKER`
+
+<a href="https://github.com/tanvi2110/apmagriflow">↗ VIEW SOURCE</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / AWS VPC PEERING
+
+Cloud networking lab demonstrating private connectivity between isolated AWS VPC environments.
+
+`AWS` `EC2` `VPC` `ROUTE TABLES` `LINUX`
+
+<a href="https://github.com/tanvi2110/aws-vpc-peering-lab">↗ VIEW SOURCE</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 / MAZE SOLVER
+
+Java-based maze-solving project focused on algorithmic problem solving.
+
+`JAVA` `ALGORITHMS` `LOGIC`
+
+<a href="https://github.com/tanvi2110/maze-solving-game-java">↗ VIEW SOURCE</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / MORE EXPERIMENTS
+
+Explore my other software experiments, prototypes and repositories.
+
+`PYTHON` `DEVELOPMENT` `EXPERIMENTS`
+
+<a href="https://github.com/tanvi2110?tab=repositories">↗ EXPLORE ALL REPOSITORIES</a>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
 ## ◈ TECH MATRIX
+
 <a id="tech-matrix"></a>
 
 <div align="center">
@@ -106,6 +163,8 @@ I enjoy working with development tools, building API-driven applications, experi
 
 ---
 
+<a id="contribution-matrix"></a>
+
 ## ◈ SYSTEM TELEMETRY
 
 <div align="center">
@@ -120,8 +179,9 @@ I enjoy working with development tools, building API-driven applications, experi
 
 </div>
 
+---
+
 ## ◈ ESTABLISH CONNECTION
-<a id="contact"></a>
 
 <div align="center">
 
@@ -131,29 +191,11 @@ I enjoy working with development tools, building API-driven applications, experi
 <a href="mailto:tanvi21cjs@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-101B30?style=for-the-badge&logo=gmail&logoColor=C4A5FF"/>
 </a>
-<a href="https://github.com/tanvi2110">
-<img src="https://img.shields.io/badge/GITHUB-101B30?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
 
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D19,50:17132E,100:080D19&height=120&section=footer" width="100%"/>
 
-<sub> TANVI SYSTEMS // END OF TRANSMISSION </sub>
+<sub>TANVI SYSTEMS // END OF TRANSMISSION</sub>
 
 </div>
-<h2 align="center">⌁ ACCESS POINTS</h2>
-
-<p align="center">
-  <a href="https://github.com/tanvi2110?tab=repositories">
-    PROJECTS
-  </a>
-  &nbsp; ◈ &nbsp;
-  <a href="#tech-matrix">
-    TECH MATRIX
-  </a>
-  &nbsp; ◈ &nbsp;
-  <a href="#contribution-matrix">
-    ACTIVITY
-  </a>
-</p>
