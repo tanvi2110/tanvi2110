@@ -1,19 +1,23 @@
+
 # Copyright 2026 Tanvi Dhandhaliya
 # SPDX-License-Identifier: Apache-2.0
+
 import os
 import json
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone, date
 from pathlib import Path
-from xml.sax.saxutils import escape
 
 USERNAME = "tanvi2110"
 TOKEN = os.environ["GH_TOKEN"]
 
+TODAY = datetime.now(timezone.utc).date()
+START_DATE = TODAY - timedelta(days=364)
+
 QUERY = """
-query($login: String!) {
+query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
-    contributionsCollection {
+    contributionsCollection(from: $from, to: $to) {
       contributionCalendar {
         totalContributions
         weeks {
@@ -28,10 +32,18 @@ query($login: String!) {
 }
 """
 
+
 def fetch_contributions():
+    start = f"{START_DATE.isoformat()}T00:00:00Z"
+    end = f"{TODAY.isoformat()}T23:59:59Z"
+
     payload = json.dumps({
         "query": QUERY,
-        "variables": {"login": USERNAME}
+        "variables": {
+            "login": USERNAME,
+            "from": start,
+            "to": end
+        }
     }).encode()
 
     request = urllib.request.Request(
@@ -39,18 +51,42 @@ def fetch_contributions():
         data=payload,
         headers={
             "Authorization": f"Bearer {TOKEN}",
-            "Content-Type": "application/json"
+            "Content-Type": "application/json",
+            "User-Agent": "Tanvi-Contribution-Orbit"
         }
     )
 
-    with urllib.request.urlopen(request) as response:
+    with urllib.request.urlopen(request, timeout=30) as response:
         result = json.loads(response.read())
 
     if "errors" in result:
         raise RuntimeError(result["errors"])
 
-    calendar = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
-    return calendar["weeks"], calendar["totalContributions"]
+    user = result.get("data", {}).get("user")
+    if not user:
+        raise RuntimeError("GitHub user data was not returned.")
+
+    calendar = user["contributionsCollection"]["contributionCalendar"]
+
+    days = []
+    for week in calendar["weeks"]:
+        for day in week["contributionDays"]:
+            day_date = date.fromisoformat(day["date"])
+
+            if START_DATE <= day_date <= TODAY:
+                days.append({
+                    "date": day["date"],
+                    "count": day["contributionCount"]
+                })
+
+    days.sort(key=lambda item: item["date"])
+
+    if not days:
+        raise RuntimeError("GitHub returned an empty contribution calendar.")
+
+    total = sum(day["count"] for day in days)
+
+    return days, total
 
 
 def star_color(count):
@@ -65,114 +101,154 @@ def star_color(count):
     return "#E8E4FF"
 
 
-def generate_svg(weeks, total):
+def generate_svg(days, total):
     width = 1100
     height = 300
     cell = 13
     gap = 5
+
     start_x = 75
     start_y = 105
 
     svg = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
+        '<svg xmlns="http://www.w3.org/2000/svg" '
+        'width="1100" height="300" viewBox="0 0 1100 300">',
+
         '<defs>',
         '<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">',
-        '<stop offset="0%" stop-color="#111A35"/>',
+        '<stop offset="0%" stop-color="#080B1A"/>',
         '<stop offset="100%" stop-color="#202447"/>',
         '</linearGradient>',
-        '<filter id="glow" x="-100%" y="-100%" width="300%" height="300%">',
+
+        '<filter id="glow" x="-100%" y="-100%" '
+        'width="300%" height="300%">',
         '<feGaussianBlur stdDeviation="3" result="blur"/>',
-        '<feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>',
+        '<feMerge>',
+        '<feMergeNode in="blur"/>',
+        '<feMergeNode in="SourceGraphic"/>',
+        '</feMerge>',
         '</filter>',
         '</defs>',
+
         '<rect width="100%" height="100%" rx="18" fill="url(#bg)"/>',
-        '<circle cx="940" cy="40" r="95" fill="none" stroke="#91DFFF" opacity=".08"/>',
-        '<circle cx="940" cy="40" r="72" fill="none" stroke="#B9B4FF" opacity=".12"/>',
-        '<text x="45" y="43" fill="#E8E4FF" font-size="21" font-family="monospace" letter-spacing="3">CONTRIBUTION ORBIT</text>',
-        '<text x="47" y="68" fill="#91DFFF" font-size="11" font-family="monospace" letter-spacing="2">CELESTIAL ACTIVITY MAP // LAST 365 DAYS</text>',
-        f'<text x="1025" y="45" fill="#E8E4FF" font-size="25" text-anchor="end" font-family="monospace">{total:,}</text>',
-        '<text x="1025" y="64" fill="#91DFFF" font-size="10" text-anchor="end" font-family="monospace">TOTAL CONTRIBUTIONS</text>',
+
+        '<circle cx="940" cy="40" r="95" fill="none" '
+        'stroke="#91DFFF" opacity=".08"/>',
+
+        '<circle cx="940" cy="40" r="72" fill="none" '
+        'stroke="#B9B4FF" opacity=".12"/>',
+
+        '<text x="45" y="43" fill="#E8E4FF" font-size="21" '
+        'font-family="monospace" letter-spacing="3">'
+        'CONTRIBUTION ORBIT</text>',
+
+        '<text x="47" y="68" fill="#91DFFF" font-size="11" '
+        'font-family="monospace" letter-spacing="2">'
+        'LIVE GITHUB DATA // LAST 365 DAYS</text>',
+
+        f'<text x="1025" y="45" fill="#E8E4FF" '
+        f'font-size="25" text-anchor="end" '
+        f'font-family="monospace">{total:,}</text>',
+
+        '<text x="1025" y="64" fill="#91DFFF" font-size="10" '
+        'text-anchor="end" font-family="monospace">'
+        'TOTAL CONTRIBUTIONS</text>'
     ]
 
-    for week_index, week in enumerate(weeks):
-        for day_index, day in enumerate(week["contributionDays"]):
-            count = day["contributionCount"]
-            x = start_x + week_index * (cell + gap)
-            y = start_y + day_index * (cell + gap)
-            color = star_color(count)
+    # Draw the actual GitHub contribution days.
+    for item in days:
+        day_date = date.fromisoformat(item["date"])
+        count = item["count"]
 
-            if count > 0:
-                svg.append(
-                    f'<circle cx="{x + cell/2}" cy="{y + cell/2}" r="5" '
-                    f'fill="{color}" filter="url(#glow)"/>'
-                )
-                svg.append(
-                    f'<circle cx="{x + cell/2}" cy="{y + cell/2}" r="2" fill="#FFFFFF"/>'
-                )
-            else:
-                svg.append(
-                    f'<circle cx="{x + cell/2}" cy="{y + cell/2}" r="2.5" fill="{color}" opacity=".55"/>'
-                )
-    # Animated astronaut travelling around the contribution orbit
+        offset = (day_date - START_DATE).days
+        column = (offset + START_DATE.weekday()) // 7
+        row = day_date.weekday()
+
+        x = start_x + column * (cell + gap)
+        y = start_y + row * (cell + gap)
+
+        color = star_color(count)
+
+        if count > 0:
+            svg.append(
+                f'<circle cx="{x + cell/2}" cy="{y + cell/2}" '
+                f'r="5" fill="{color}" filter="url(#glow)"/>'
+            )
+            svg.append(
+                f'<circle cx="{x + cell/2}" cy="{y + cell/2}" '
+                'r="2" fill="#FFFFFF"/>'
+            )
+        else:
+            svg.append(
+                f'<circle cx="{x + cell/2}" cy="{y + cell/2}" '
+                f'r="2.5" fill="{color}" opacity=".55"/>'
+            )
+
+    # Astronaut spacecraft orbit.
     svg.append("""
-        <path id="astronaut-orbit"
-              d="M 75 165 C 75 85, 1025 85, 1025 165
-                 C 1025 245, 75 245, 75 165"
-              fill="none" stroke="none"/>
+    <path id="orbitPath"
+      d="M 50 165 C 50 65, 1050 65, 1050 165
+         C 1050 265, 50 265, 50 165"
+      fill="none" stroke="none"/>
 
-        <g>
-            <animateMotion
-                dur="24s"
-                repeatCount="indefinite"
-                rotate="auto">
-                <mpath href="#astronaut-orbit"/>
-            </animateMotion>
+    <g>
+      <animateMotion dur="35s" repeatCount="indefinite"
+                     rotate="auto">
+        <mpath href="#orbitPath"/>
+      </animateMotion>
 
-            <!-- Spaceship -->
-            <path d="M -15 0 Q -8 -11 7 -7
-                     L 15 0 L 7 7 Q -8 11 -15 0"
-                  fill="#B9B4FF"
-                  stroke="#E8E4FF"
-                  stroke-width="1.2"/>
+      <path d="M -15 0 Q -8 -11 7 -7 L 15 0
+               L 7 7 Q -8 11 -15 0"
+            fill="#B9B4FF" stroke="#E8E4FF"
+            stroke-width="1.2"/>
 
-            <!-- Cockpit -->
-            <circle cx="2" cy="0" r="4"
-                    fill="#91DFFF"/>
+      <circle cx="2" cy="0" r="4" fill="#91DFFF"/>
 
-            <!-- Astronaut helmet -->
-            <circle cx="-7" cy="0" r="4.5"
-                    fill="#F4C9E8"
-                    stroke="#FFFFFF"
-                    stroke-width="1"/>
+      <circle cx="-7" cy="0" r="4.5"
+              fill="#F4C9E8" stroke="#FFFFFF"
+              stroke-width="1"/>
 
-            <circle cx="-7" cy="0" r="2"
-                    fill="#26324F"/>
+      <circle cx="-7" cy="0" r="2" fill="#26324F"/>
 
-            <!-- Engine glow -->
-            <path d="M -15 -3 L -21 0 L -15 3"
-                  fill="#91DFFF"
-                  opacity=".9"/>
-        </g>
+      <path d="M -15 -3 L -21 0 L -15 3"
+            fill="#91DFFF" opacity=".9"/>
+    </g>
     """)
 
-  
     svg.extend([
-        '<text x="75" y="260" fill="#91DFFF" font-size="10" font-family="monospace">LESS ACTIVITY</text>',
+        '<text x="75" y="260" fill="#91DFFF" '
+        'font-size="10" font-family="monospace">'
+        'LESS ACTIVITY</text>',
+
         '<circle cx="190" cy="256" r="4" fill="#26324F"/>',
         '<circle cx="211" cy="256" r="4" fill="#91DFFF"/>',
         '<circle cx="232" cy="256" r="4" fill="#B9B4FF"/>',
         '<circle cx="253" cy="256" r="4" fill="#F4C9E8"/>',
         '<circle cx="274" cy="256" r="4" fill="#E8E4FF"/>',
-        '<text x="295" y="260" fill="#91DFFF" font-size="10" font-family="monospace">MORE ACTIVITY</text>',
-        '<text x="1025" y="260" fill="#B9B4FF" font-size="10" text-anchor="end" font-family="monospace">TANVI // OBSERVATORY</text>',
+
+        '<text x="295" y="260" fill="#91DFFF" '
+        'font-size="10" font-family="monospace">'
+        'MORE ACTIVITY</text>',
+
+        '<text x="1025" y="260" fill="#B9A5FF" '
+        'font-size="10" text-anchor="end" '
+        'font-family="monospace">TANVI // OBSERVATORY</text>',
+
         '</svg>'
     ])
 
     Path("dist").mkdir(exist_ok=True)
-    Path("dist/contribution-orbit.svg").write_text("\n".join(svg), encoding="utf-8")
+
+    Path("dist/contribution-orbit.svg").write_text(
+        "\n".join(svg),
+        encoding="utf-8"
+    )
 
 
 if __name__ == "__main__":
-    weeks, total = fetch_contributions()
-    generate_svg(weeks, total)
-    print(f"Contribution Orbit generated: {total} contributions")
+    days, total = fetch_contributions()
+    generate_svg(days, total)
+
+    print(f"Total contributions: {total}")
+    print(f"Date range: {START_DATE} to {TODAY}")
+    print("Contribution Orbit generated successfully.")
