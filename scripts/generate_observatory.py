@@ -168,6 +168,7 @@ def fetch_repository_data():
     }
 
 
+
 def svg_start(width, height, title, subtitle):
     return [
         (
@@ -178,8 +179,8 @@ def svg_start(width, height, title, subtitle):
         """
         <defs>
           <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#080B1A"/>
-            <stop offset="100%" stop-color="#202447"/>
+            <stop offset="0%" stop-color="#0D1117"/>
+            <stop offset="100%" stop-color="#161B2D"/>
           </linearGradient>
           <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
             <stop offset="0%" stop-color="#8EDFFF"/>
@@ -187,21 +188,18 @@ def svg_start(width, height, title, subtitle):
           </linearGradient>
         </defs>
         """,
-        '<rect width="100%" height="100%" rx="16" fill="url(#background)"/>',
-        '<circle cx="92%" cy="0" r="100" fill="none" stroke="#8EDFFF" opacity=".07"/>',
-        '<circle cx="92%" cy="0" r="76" fill="none" stroke="#B9A5FF" opacity=".08"/>',
+        '<rect width="100%" height="100%" rx="12" fill="url(#background)" stroke="#30363D"/>',
         (
-            f'<text x="25" y="34" fill="{TEXT}" font-size="17" '
-            f'font-family="monospace" letter-spacing="2">'
+            f'<text x="25" y="34" fill="#E6EDF3" font-size="17" '
+            f'font-family="Arial, sans-serif" font-weight="600">'
             f'{html.escape(title)}</text>'
         ),
         (
-            f'<text x="25" y="54" fill="{CYAN}" font-size="9" '
-            f'font-family="monospace" letter-spacing="1.5">'
+            f'<text x="25" y="55" fill="#8B949E" font-size="10" '
+            f'font-family="Arial, sans-serif">'
             f'{html.escape(subtitle)}</text>'
         ),
     ]
-
 
 def svg_end(elements):
     elements.append("</svg>")
@@ -214,51 +212,47 @@ def write_svg(filename, elements):
     print(f"Generated {path}")
 
 
-def draw_metric(elements, x, y, label, value, width=150):
-    elements.extend([
-        (
-            f'<rect x="{x}" y="{y}" width="{width}" height="69" '
-            f'rx="9" fill="{PANEL}" stroke="#293451" stroke-width="1"/>'
-        ),
-        (
-            f'<text x="{x + 13}" y="{y + 25}" fill="{MUTED}" '
-            f'font-family="monospace" font-size="9" letter-spacing="1">'
-            f'{html.escape(label.upper())}</text>'
-        ),
-        (
-            f'<text x="{x + 13}" y="{y + 52}" fill="{WHITE}" '
-            f'font-family="monospace" font-size="21" font-weight="bold">'
-            f'{value:,}</text>'
-        ),
-    ])
-
-
 def generate_stats(metrics, repositories):
     contributions = metrics["contributionCalendar"]["totalContributions"]
 
     cards = [
-        ("CONTRIBUTIONS", contributions),
-        ("COMMITS", metrics["totalCommitContributions"]),
-        ("PULL REQUESTS", metrics["totalPullRequestContributions"]),
-        ("ISSUES", metrics["totalIssueContributions"]),
-        ("STARS EARNED", repositories["stars"]),
-        ("PUBLIC REPOS", repositories["repositories"]),
+        ("Total Contributions", contributions),
+        ("Commits", metrics["totalCommitContributions"]),
+        ("Pull Requests", metrics["totalPullRequestContributions"]),
+        ("Issues", metrics["totalIssueContributions"]),
+        ("Stars Earned", repositories["stars"]),
+        ("Public Repositories", repositories["repositories"]),
     ]
 
     svg = svg_start(
         520,
-        245,
-        "GITHUB STATISTICS",
-        "ROLLING 365-DAY ACTIVITY // LIVE API DATA",
+        220,
+        "Tanvi's GitHub Stats",
+        "GitHub activity // Rolling 365 days",
     )
 
     positions = [
-        (25, 72), (190, 72), (355, 72),
-        (25, 153), (190, 153), (355, 153),
+        (25, 85), (190, 85), (355, 85),
+        (25, 155), (190, 155), (355, 155),
     ]
 
     for (label, value), (x, y) in zip(cards, positions):
-        draw_metric(svg, x, y, label, value, 140)
+        svg.extend([
+            (
+                f'<circle cx="{x + 5}" cy="{y - 5}" r="3" '
+                f'fill="#8EDFFF"/>'
+            ),
+            (
+                f'<text x="{x + 16}" y="{y}" fill="#8B949E" '
+                f'font-family="Arial, sans-serif" font-size="10">'
+                f'{html.escape(label)}</text>'
+            ),
+            (
+                f'<text x="{x}" y="{y + 29}" fill="#B9A5FF" '
+                f'font-family="Arial, sans-serif" font-size="23" '
+                f'font-weight="600">{value:,}</text>'
+            ),
+        ])
 
     write_svg("stats.svg", svg)
 
@@ -275,42 +269,64 @@ def generate_languages(repositories):
 
     svg = svg_start(
         520,
-        245,
-        "LANGUAGE CONSTELLATION",
-        "CODE DISTRIBUTION // OWNED PUBLIC REPOSITORIES",
+        220,
+        "Most Used Languages",
+        "Language distribution // Owned public repositories",
     )
 
     if not ranked or total_bytes == 0:
         svg.append(
-            f'<text x="25" y="120" fill="{MUTED}" '
-            f'font-family="monospace" font-size="13">'
-            f'No language data available.</text>'
+            '<text x="25" y="120" fill="#8B949E" '
+            'font-family="Arial, sans-serif" font-size="13">'
+            'No language data available.</text>'
         )
     else:
-        for index, (language, amount) in enumerate(ranked):
-            y = 83 + index * 25
+        # Stacked language bar.
+        bar_x = 25
+        bar_y = 76
+        bar_width = 470
+        bar_height = 10
+        current_x = bar_x
+
+        for language, amount in ranked:
+            percentage = amount / total_bytes
+            segment_width = bar_width * percentage
+            color = LANGUAGE_COLORS.get(language, "#B9A5FF")
+
+            svg.append(
+                f'<rect x="{current_x:.2f}" y="{bar_y}" '
+                f'width="{segment_width:.2f}" height="{bar_height}" '
+                f'fill="{color}"/>'
+            )
+
+            current_x += segment_width
+
+        # Language legend in two columns.
+        positions = [
+            (25, 115), (270, 115),
+            (25, 155), (270, 155),
+            (25, 195), (270, 195),
+        ]
+
+        for (language, amount), (x, y) in zip(ranked, positions):
             percentage = amount / total_bytes * 100
-            bar_width = 265 * percentage / 100
-            color = LANGUAGE_COLORS.get(language, PURPLE)
+            color = LANGUAGE_COLORS.get(language, "#B9A5FF")
 
             svg.extend([
                 (
-                    f'<text x="25" y="{y + 4}" fill="{TEXT}" '
-                    f'font-family="monospace" font-size="11">'
+                    f'<circle cx="{x + 5}" cy="{y - 4}" r="4" '
+                    f'fill="{color}"/>'
+                ),
+                (
+                    f'<text x="{x + 17}" y="{y}" fill="#E6EDF3" '
+                    f'font-family="Arial, sans-serif" font-size="11">'
                     f'{html.escape(language)}</text>'
                 ),
                 (
-                    f'<rect x="165" y="{y - 7}" width="265" height="9" '
-                    f'rx="4" fill="#26324F"/>'
-                ),
-                (
-                    f'<rect x="165" y="{y - 7}" width="{bar_width:.2f}" '
-                    f'height="9" rx="4" fill="{color}"/>'
-                ),
-                (
-                    f'<text x="490" y="{y + 4}" fill="{MUTED}" '
-                    f'text-anchor="end" font-family="monospace" '
-                    f'font-size="10">{percentage:.1f}%</text>'
+                    f'<text x="{x + 220}" y="{y}" fill="#8B949E" '
+                    f'text-anchor="end" '
+                    f'font-family="Arial, sans-serif" font-size="10">'
+                    f'{percentage:.1f}%</text>'
                 ),
             ])
 
@@ -337,14 +353,12 @@ def calculate_streaks(days):
         longest = max(longest, current_run)
         previous = active_day
 
-    today = TODAY
+    current_date = None
 
-    if today in active_dates:
-        current_date = today
-    elif today - timedelta(days=1) in active_dates:
-        current_date = today - timedelta(days=1)
-    else:
-        current_date = None
+    if TODAY in active_dates:
+        current_date = TODAY
+    elif TODAY - timedelta(days=1) in active_dates:
+        current_date = TODAY - timedelta(days=1)
 
     current = 0
 
@@ -352,41 +366,47 @@ def calculate_streaks(days):
         current += 1
         current_date -= timedelta(days=1)
 
-    return current, longest, len(active_dates)
+    return current, longest
 
 
 def generate_streak(days, total):
-    current, longest, active_days = calculate_streaks(days)
+    current, longest = calculate_streaks(days)
 
     svg = svg_start(
         900,
-        185,
-        "CONTRIBUTION STREAK",
-        "GITHUB CONTRIBUTION CALENDAR // SAME SOURCE AS CONTRIBUTION ORBIT",
+        190,
+        "GitHub Streak",
+        "Contribution activity // Rolling 365 days",
     )
 
-    svg.extend([
-        f'<rect x="25" y="72" width="850" height="91" rx="11" fill="{PANEL}" stroke="#293451"/>',
-        f'<text x="48" y="101" fill="{CYAN}" font-family="monospace" font-size="10" letter-spacing="1">TOTAL CONTRIBUTIONS</text>',
-        f'<text x="48" y="143" fill="{WHITE}" font-family="monospace" font-size="36" font-weight="bold">{total:,}</text>',
-    ])
+    svg.append(
+        '<rect x="20" y="75" width="860" height="90" '
+        'rx="10" fill="#161B2D" stroke="#30363D"/>'
+    )
 
-    streak_metrics = [
+    metrics = [
         ("CURRENT STREAK", current),
         ("LONGEST STREAK", longest),
-        ("ACTIVE DAYS", active_days),
+        ("TOTAL CONTRIBUTIONS", total),
     ]
 
-    positions = [390, 555, 720]
+    positions = [165, 450, 735]
 
-    for (label, value), x in zip(streak_metrics, positions):
+    for (label, value), x in zip(metrics, positions):
         svg.extend([
-            f'<text x="{x}" y="112" fill="{MUTED}" font-family="monospace" font-size="9">{label}</text>',
-            f'<text x="{x}" y="143" fill="{PURPLE}" font-family="monospace" font-size="25" font-weight="bold">{value:,}</text>',
+            (
+                f'<text x="{x}" y="112" fill="#8B949E" '
+                f'text-anchor="middle" font-family="Arial, sans-serif" '
+                f'font-size="11">{label}</text>'
+            ),
+            (
+                f'<text x="{x}" y="145" fill="#B9A5FF" '
+                f'text-anchor="middle" font-family="Arial, sans-serif" '
+                f'font-size="27" font-weight="600">{value:,}</text>'
+            ),
         ])
 
     write_svg("streak.svg", svg)
-
 
 def main():
     print("Fetching GitHub contribution calendar...")
