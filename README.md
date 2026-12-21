@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/tanvi-header.svg" width="100%" alt="Tanvi Dhandhaliya — Backend and DevOps Engineer"/>
+<img src="./assets/tanvi-header.svg" width="100%" alt="Tanvi Dhandhaliya — Backend and DevOps"/>
 
 <br/>
 
@@ -84,12 +84,25 @@
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&include_all_commits=true&hide_border=true&bg_color=080B1A&title_color=B9A5FF&icon_color=8EDFFF&text_color=DDE7FF&rank_icon=github" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanvi2110&layout=compact&hide_border=true&bg_color=080B1A&title_color=B9A5FF&text_color=DDE7FF" width="49%"/>
+<img
+src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=080B1A&title_color=B9A5FF&icon_color=8EDFFF&text_color=DDE7FF&rank_icon=github"
+width="49%"
+alt="GitHub statistics"
+/>
 
-<br/>
+<img
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanvi2110&layout=compact&hide_border=true&bg_color=080B1A&title_color=B9A5FF&text_color=DDE7FF"
+width="49%"
+alt="Most used programming languages"
+/>
 
-<img src="https://streak-stats.demolab.com?user=tanvi2110&hide_border=true&background=080B1A&ring=8EDFFF&fire=B9A5FF&currStreakLabel=B9A5FF&sideLabels=DDE7FF&dates=8495B5&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%"/>
+<br/><br/>
+
+<img
+src="https://streak-stats.demolab.com?user=tanvi2110&hide_border=true&background=080B1A&ring=8EDFFF&fire=B9A5FF&currStreakLabel=B9A5FF&sideLabels=DDE7FF&dates=8495B5&currStreakNum=FFFFFF&sideNums=FFFFFF"
+width="75%"
+alt="GitHub contribution streak"
+/>
 
 </div>
 
@@ -103,7 +116,11 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/tanvi2110/tanvi2110/output/contribution-orbit.svg" alt="Custom celestial contribution calendar" width="100%"/>
+<img
+src="https://raw.githubusercontent.com/tanvi2110/tanvi2110/output/contribution-orbit.svg"
+alt="Custom celestial contribution calendar"
+width="100%"
+/>
 
 </div>
 
@@ -116,6 +133,7 @@
 <a href="https://www.linkedin.com/in/tanvi-dhandhaliya-a1a276349/">
 <img src="https://img.shields.io/badge/LINKEDIN-171A38?style=for-the-badge&logo=linkedin&logoColor=8EDFFF"/>
 </a>
+
 <a href="mailto:tanvi21cjs@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-171A38?style=for-the-badge&logo=gmail&logoColor=B9A5FF"/>
 </a>
