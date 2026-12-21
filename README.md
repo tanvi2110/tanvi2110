@@ -11,8 +11,8 @@
 <a href="https://github.com/tanvi2110?tab=followers">
 <img src="https://img.shields.io/github/followers/tanvi2110?style=for-the-badge&color=6557B8&labelColor=101329&label=FOLLOWERS"/>
 </a>
-<img src="https://img.shields.io/badge/STATUS-EXPLORING%20%26%20BUILDING-29234F?style=for-the-badge&logoColor=DDE7FF"/>
-<img src="https://img.shields.io/badge/FOCUS-BACKEND%20%2B%20DEVOPS-18213D?style=for-the-badge&logoColor=8EDFFF"/>
+<img src="https://img.shields.io/badge/STATUS-EXPLORING%20%26%20BUILDING-29234F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-BACKEND%20%2B%20DEVOPS-18213D?style=for-the-badge"/>
 
 </div>
 
@@ -36,29 +36,49 @@
 
 ---
 
-## MISSION CONTROL PROFILE
+## MISSION PROFILE
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/IDENTITY-TANVI%20DHANDHALIYA-171A38?style=for-the-badge&labelColor=080B1A&color=171A38"/>
+<img src="https://img.shields.io/badge/CLASS-IT%20UNDERGRADUATE-25204C?style=for-the-badge&labelColor=080B1A&color=25204C"/>
+
+<br/><br/>
+
+### Exploring the intersection of Cloud, Backend & Automation.
+
+<p align="center">
+Building my path through backend engineering, cloud infrastructure and intelligent automation.
+I enjoy understanding how systems work, connecting technologies and turning ideas into practical solutions.
+</p>
 
 <br/>
 
-<img src="https://img.shields.io/badge/ROLE-BACKEND%20%26%20DEVOPS-25204C?style=for-the-badge&labelColor=080B1A&color=25204C"/>
-
+<table>
+<tr>
+<td align="center" width="33%">
+<b>01 / CLOUD SYSTEMS</b>
 <br/><br/>
-
-<img src="https://img.shields.io/badge/CLOUD%20INFRASTRUCTURE-AWS-211B46?style=flat-square&logo=amazonaws&logoColor=8EDFFF"/>
-<img src="https://img.shields.io/badge/AUTOMATION-CI%2FCD-211B46?style=flat-square&logo=githubactions&logoColor=B9A5FF"/>
-<img src="https://img.shields.io/badge/ENGINEERING-BACKEND-211B46?style=flat-square&logo=code&logoColor=8EDFFF"/>
-
+AWS · GCP · Docker
+</td>
+<td align="center" width="33%">
+<b>02 / ENGINEERING</b>
 <br/><br/>
+Backend · APIs · Databases
+</td>
+<td align="center" width="33%">
+<b>03 / AUTOMATION</b>
+<br/><br/>
+CI/CD · AI Integration
+</td>
+</tr>
+</table>
 
-<sub>INFORMATION TECHNOLOGY UNDERGRADUATE // EXPLORING THE DIGITAL UNIVERSE</sub>
+<br/>
+
+<sub>MISSION: LEARN CONTINUOUSLY · BUILD PRACTICALLY · EXPLORE BEYOND LIMITS</sub>
 
 </div>
-
-I'm an Information Technology undergraduate interested in backend engineering, cloud infrastructure and DevOps. I enjoy exploring technologies, building practical systems and learning how software works behind the scenes.
 
 ---
 
