@@ -1,26 +1,21 @@
 
-<!--
-  TANVI DHANDHALIYA | MIDNIGHT DEVELOPER
-  GitHub: tanvi2110
--->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:070B16,35:101B35,70:242044,100:080D18&text=TANVI%20DHANDHALIYA&fontSize=43&fontColor=EAF4FF&fontAlignY=39&desc=Cloud%20%2F%20Infrastructure%20%2F%20AI%20Automation&descSize=16&descColor=A9C9EE&descAlignY=59&animation=fadeIn"/>
+<img src="./assets/tanvi-header.svg" width="100%" alt="Tanvi Dhandhaliya — Backend and DevOps Engineer"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=B9DFFF&center=true&vCenter=true&width=650&lines=IT+Undergraduate+%40+GCET;Exploring+AWS+%26+Cloud+Infrastructure;Building+AI-powered+Applications;Backend+Development+%7C+Automation;Always+Learning.+Always+Building." />
-
-<br/><br/>
-
 <a href="https://github.com/tanvi2110">
-<img src="https://komarev.com/ghpvc/?username=tanvi2110&style=flat-square&color=334C70&label=VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=tanvi2110&style=for-the-badge&color=243B5A&label=PROFILE+VIEWS" />
 </a>
-&nbsp;
 <a href="https://github.com/tanvi2110?tab=followers">
-<img src="https://img.shields.io/github/followers/tanvi2110?style=flat-square&color=334C70&labelColor=080D18&label=FOLLOWERS"/>
+<img src="https://img.shields.io/github/followers/tanvi2110?style=for-the-badge&color=243B5A&labelColor=0B1020&label=FOLLOWERS"/>
 </a>
+<img src="https://img.shields.io/badge/STATUS-BUILDING%20%26%20LEARNING-193D3A?style=for-the-badge&logo=statuspage&logoColor=9CEBDD"/>
+<img src="https://img.shields.io/badge/FOCUS-BACKEND%20%2B%20DEVOPS-292044?style=for-the-badge&logo=github&logoColor=CDB8FF"/>
+
+<img src="https://img.shields.io/badge/PUBLIC%20REPOSITORIES-LIVE-15283E?style=for-the-badge&logo=github&logoColor=9DE8FF" alt="Public repositories"/>
+<img src="https://img.shields.io/badge/STARS%20EARNED-SEE%20ANALYTICS-25203D?style=for-the-badge&logo=github&logoColor=D4B9FF"/>
 
 </div>
 
@@ -28,221 +23,122 @@
 
 <div align="center">
 
-`01 — PROFILE` &nbsp; ✦ &nbsp; `02 — STACK` &nbsp; ✦ &nbsp; `03 — PROJECTS` &nbsp; ✦ &nbsp; `04 — ACTIVITY`
+# ◈ ACCESS POINTS
+
+<img src="./assets/access-points.svg" width="100%" alt="Tanvi System portfolio access portal"/>
+
+<br/>
+
+<a href="https://github.com/tanvi2110?tab=repositories">
+<img src="https://img.shields.io/badge/01-PROJECTS-14283D?style=for-the-badge&logo=github&logoColor=9DE8FF"/>
+</a>
+<a href="#tech-matrix">
+<img src="https://img.shields.io/badge/02-SKILLS-211B38?style=for-the-badge&logo=codefactor&logoColor=CBB5FF"/>
+</a>
+<a href="#certifications">
+<img src="https://img.shields.io/badge/03-CERTIFICATIONS-211B38?style=for-the-badge&logo=google-scholar&logoColor=CBB5FF"/>
+</a>
+<a href="#contact">
+<img src="https://img.shields.io/badge/04-CONTACT-14302D?style=for-the-badge&logo=gmail&logoColor=9DEBDD"/>
+</a>
 
 </div>
 
 ---
 
-<div align="center">
-
-### ⌁ ABOUT ME
-
-*Curious about infrastructure. Interested in automation. Driven by building.*
-
-</div>
+## ◈  SYSTEM PROFILE
 
 ```yaml
 name: Tanvi Dhandhaliya
-education: B.Tech Information Technology @ GCET
+role: Aspiring Backend + DevOps Engineer
+education: B.Tech Information Technology
 
 interests:
-  - Cloud Computing & AWS
-  - Cloud Infrastructure & Networking
-  - DevOps & Containerization
-  - AI Automation
   - Backend Engineering
-
-currently_exploring:
+  - Cloud Infrastructure
   - AWS & Google Cloud
+  - DevOps & CI/CD
+  - AI Automation & LLM Integration
+
+currently_learning:
   - Cloud Architecture
-  - Docker & DevOps
+  - Containerization
+  - Infrastructure Automation
   - Data Structures & Algorithms
 
-mindset: "Learn by building."
+philosophy: "Build. Automate. Improve."
 ```
 
-I'm an IT undergraduate who enjoys exploring how software, cloud infrastructure and automation work together.
+I'm an Information Technology undergraduate interested in engineering reliable backend systems and exploring cloud infrastructure.
 
-I have worked on backend applications, AI-integrated systems and cloud networking projects. Currently, I'm focusing on strengthening my cloud and infrastructure fundamentals while building practical engineering projects.
+I enjoy working with development tools, building API-driven applications, experimenting with AI automation and understanding how modern applications are deployed and maintained.
 
 ---
 
-## ⌁ 01 / TECHNICAL ARSENAL
+## ◈ TECH MATRIX
+<a id="tech-matrix"></a>
 
 <div align="center">
 
 **CLOUD & INFRASTRUCTURE**
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,git,github&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux&theme=dark"/>
 
-<br/>
+<br/><br/>
+
+**VERSION CONTROL & CI/CD**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark"/>
+
+<br/><br/>
 
 **BACKEND ENGINEERING**
 
-<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,nodejs,express&theme=dark"/>
-
-<br/>
-
-**DATABASES & DATA**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma&theme=dark"/>
-
-<br/>
-
-**AI / ML**
-
-<img src="https://skillicons.dev/icons?i=sklearn,pytorch,opencv,tensorflow&theme=dark"/>
-
-<br/>
-
-**FRONTEND & DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=react,typescript,javascript,html,css,vite,tailwind&theme=dark"/>
-
-</div>
-
----
-
-## ⌁ 02 / SELECTED WORK
-
-<div align="center">
-
-*Some things I've built, configured and experimented with.*
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/01-AI%20%2F%20BACKEND-14263D?style=flat-square"/>
-
-### AgriFlow
-
-**AI-powered agricultural recommendation system**
-
-A multi-service application combining backend engineering and machine learning.
-
-`JAVA` `SPRING BOOT` `PYTHON` `FASTAPI` `POSTGRESQL` `DOCKER`
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/02-AWS%20%2F%20NETWORKING-252044?style=flat-square"/>
-
-### AWS VPC Peering
-
-**Private connectivity between AWS environments**
-
-Configured interconnected VPC environments with EC2 instances, subnets and routing.
-
-`AWS` `EC2` `VPC` `ROUTE TABLES` `LINUX` `SSH`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/03-FULL%20STACK-183333?style=flat-square"/>
-
-### EcoSphere
-
-**ESG-focused application**
-
-A hackathon project developed with a modern full-stack architecture.
-
-`REACT` `TYPESCRIPT` `NODE.JS` `EXPRESS` `PRISMA` `POSTGRESQL`
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/04-ALGORITHMS-29213E?style=flat-square"/>
-
-### Autonomous Maze Solver
-
-**Algorithm-driven robotics project**
-
-Worked on algorithm development and technical documentation for an autonomous maze-solving robot.
-
-`ALGORITHMS` `PROBLEM SOLVING` `ROBOTICS`
-
-</td>
-</tr>
-</table>
-
----
-
-## ⌁ 03 / CURRENTLY EXPLORING
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/AWS-Cloud%20Services-15243A?style=flat-square&logo=amazonaws&logoColor=B9DFFF"/>
-<img src="https://img.shields.io/badge/GCP-Cloud%20Platform-15243A?style=flat-square&logo=googlecloud&logoColor=B9DFFF"/>
-<img src="https://img.shields.io/badge/Docker-Containers-15243A?style=flat-square&logo=docker&logoColor=B9DFFF"/>
-<img src="https://img.shields.io/badge/DSA-Problem%20Solving-15243A?style=flat-square&logo=leetcode&logoColor=B9DFFF"/>
-
-</div>
-
-My current learning priorities:
-
-- Understanding AWS services and cloud architecture.
-- Practicing cloud networking and infrastructure.
-- Building confidence with Docker and DevOps workflows.
-- Improving DSA and problem-solving skills.
-
----
-
-## ⌁ 04 / GITHUB TELEMETRY
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&hide_border=true&bg_color=0B1120&title_color=B9DFFF&icon_color=C5B6FF&text_color=D4DEEF&rank_icon=github&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanvi2110&layout=compact&hide_border=true&bg_color=0B1120&title_color=B9DFFF&text_color=D4DEEF"/>
+<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi&theme=dark"/>
 
 <br/><br/>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=tanvi2110&hide_border=true&background=0B1120&ring=B9DFFF&fire=C5B6FF&currStreakLabel=B9DFFF&sideLabels=D4DEEF&dates=8798B5&currStreakNum=EDF4FF&sideNums=EDF4FF"/>
+**DATABASES & API TOOLS**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,postman&theme=dark"/>
 
 </div>
 
 ---
 
-## ⌁ 05 / CONTRIBUTION MATRIX
+## ◈ SYSTEM TELEMETRY
 
 <div align="center">
 
-*Every contribution is another step forward.*
+<img src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1020&title_color=82E8FF&icon_color=C4A5FF&text_color=DCE7F8&rank_icon=github" width="49%"/>
 
-<img src="https://raw.githubusercontent.com/tanvi2110/tanvi2110/output/github-contribution-grid-snake.svg" width="100%" alt="Animated light lavender snake moving across contribution graph"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanvi2110&layout=compact&hide_border=true&bg_color=0B1020&title_color=82E8FF&text_color=DCE7F8" width="49%"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=tanvi2110&hide_border=true&background=0B1020&ring=82E8FF&fire=C4A5FF&currStreakLabel=82E8FF&sideLabels=DCE7F8&dates=8495B5&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%"/>
 
 </div>
 
----
-
-## ⌁ 06 / ESTABLISH CONNECTION
+## ◈ ESTABLISH CONNECTION
+<a id="contact"></a>
 
 <div align="center">
 
-<a href="https://linkedin.com/in/tanvi-dhandhaliya-a1a276349">
-<img src="https://img.shields.io/badge/LINKEDIN-101B30?style=for-the-badge&logo=linkedin&logoColor=B9DFFF"/>
+<a href="https://www.linkedin.com/in/tanvi-dhandhaliya-a1a276349/">
+<img src="https://img.shields.io/badge/LINKEDIN-101B30?style=for-the-badge&logo=linkedin&logoColor=82E8FF"/>
 </a>
-
 <a href="mailto:tanvi21cjs@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-101B30?style=for-the-badge&logo=gmail&logoColor=C5B6FF"/>
+<img src="https://img.shields.io/badge/EMAIL-101B30?style=for-the-badge&logo=gmail&logoColor=C4A5FF"/>
 </a>
-
 <a href="https://github.com/tanvi2110">
-<img src="https://img.shields.io/badge/GITHUB-101B30?style=for-the-badge&logo=github&logoColor=EDF4FF"/>
+<img src="https://img.shields.io/badge/GITHUB-101B30?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
 <br/><br/>
 
-<sub>Designed in midnight mode. Built with curiosity.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D19,50:17132E,100:080D19&height=120&section=footer" width="100%"/>
 
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080D18,50:171D39,100:312E57"/>
+<sub> TANVI SYSTEMS // END OF TRANSMISSION </sub>
 
 </div>
