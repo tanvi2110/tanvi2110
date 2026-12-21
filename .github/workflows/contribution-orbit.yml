@@ -25,7 +25,7 @@ jobs:
       - name: Generate celestial contribution calendar
         run: python scripts/generate_contribution_orbit.py
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.ORBIT_TOKEN }}
 
       - name: Publish Contribution Orbit
         uses: crazy-max/ghaction-github-pages@v3.1.0
