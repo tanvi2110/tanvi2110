@@ -1,26 +1,155 @@
-<h1 align="center">Hello , I'm TANVI DHANDHALIYA</h1>
-<h3 align="center">Cloud Explorer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tanvi2110&label=Profile%20views&color=0e75b6&style=flat" alt="tanvi2110" /> </p>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tanvi2110" alt="tanvi2110" /></a> </p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080B16,50:15142B,100:080B16&height=190&section=header&text=TANVI%20DHANDHALIYA&fontSize=38&fontColor=00D9FF&animation=fadeIn&fontAlignY=45&desc=BACKEND%20%2B%20DEVOPS%20ENGINEER&descSize=15&descColor=A78BFA&descAlignY=68" />
 
-- 🌱 I’m currently learning **AWS and GCP services**
+### `> Building reliable systems. Automating everything.`
 
-- 💬 Ask me about **Ai automation and Springboot**
+![Profile Views](https://komarev.com/ghpvc/?username=tanvi2110&label=PROFILE+VIEWS&color=8b5cf6&style=flat-square)
+![Followers](https://img.shields.io/github/followers/tanvi2110?label=FOLLOWERS&color=00bfff&style=flat-square)
+![Stars](https://img.shields.io/github/stars/tanvi2110?label=TOTAL+STARS&color=8b5cf6&style=flat-square)
 
-- 📫 How to reach me **tanvi21cjs@gmail.com**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/tanvi-dhandhaliya-a1a276349" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/tanvi-dhandhaliya-a1a276349" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<div align="center">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tanvi2110&show_icons=true&theme=dark&locale=en&layout=compact" alt="tanvi2110" /></p>
+## ━━━━━━━ ACCESS POINTS ━━━━━━━
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&locale=en" alt="tanvi2110" /></p>
+`projects` • `skills` • `contact`
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tanvi2110&" alt="tanvi2110" /></p>
+</div>
+
+<div align="center">
+
+<table width="100%">
+<tr>
+<td align="center">
+
+### ◈ TANVI SYSTEM
+
+**BACKEND + DEVOPS**
+
+Cloud | Automation | Development
+
+[PROJECTS](#-my-work) · [SKILLS](#-tech-stack) · [CONTACT](#-connect-with-me)
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 👩‍🚀 SYSTEM PROFILE
+
+```yaml
+name: Tanvi Dhandhaliya
+education: B.Tech Information Technology
+role: Backend & DevOps Engineer (Aspiring)
+
+focus:
+  - Backend Engineering
+  - Cloud Computing
+  - DevOps & Automation
+  - AI Integration
+
+currently_learning:
+  - AWS
+  - Google Cloud Platform
+  - Docker
+  - CI/CD
+  - Cloud Infrastructure
+
+mission: Automate everything, build reliable systems.
+```
+
+- 🌱 Currently exploring **AWS and GCP services**.
+- ⚙️ Interested in **Spring Boot, DevOps and AI Automation**.
+- 🐳 Learning containerization and CI/CD workflows.
+- 🎯 Working towards becoming a Backend + DevOps Engineer.
+
+---
+
+## ⚡ TECH STACK
+
+<div align="center">
+
+**CLOUD & DEVOPS**
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,git,github,githubactions" />
+
+<br/><br/>
+
+**BACKEND DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi" />
+
+<br/><br/>
+
+**DATABASES & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,postman,vscode,idea" />
+
+<br/><br/>
+
+**WEB TECHNOLOGIES**
+
+<img src="https://skillicons.dev/icons?i=html,css,javascript" />
+
+</div>
+
+---
+
+## ◈ MY WORK
+
+<div align="center">
+
+| Area | Focus |
+|:---:|:---|
+| Backend | Java, Spring Boot, REST APIs |
+| Cloud | AWS, GCP, Infrastructure |
+| DevOps | Docker, Git, CI/CD |
+| AI | LLMs, AI Automation, Integration |
+
+</div>
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6&text_color=C9D1D9" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanvi2110&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" />
+
+</div>
+
+---
+
+## 📡 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/tanvi-dhandhaliya-a1a276349/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:tanvi21cjs@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/tanvi2110">
+<img src="https://img.shields.io/badge/GITHUB-Profile-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### `> END OF TRANSMISSION_`
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:8B5CF6,100:0D1117&height=100&section=footer" />
+
+</div>
