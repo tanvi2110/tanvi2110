@@ -85,27 +85,27 @@
 <br/><br/>
 
 <img
-src="./assets/observatory/top-langs.svg"
+src="https://github-readme-stats.vercel.app/api/top-langs?username=tanvi2110&show_icons=true&theme=dark&locale=en&layout=compact"
 width="49%"
-alt="Top programming languages"
+alt="Top Languages"
 />
 <img
-src="./assets/observatory/stats.svg"
+src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&locale=en"
 width="49%"
-alt="GitHub statistics"
+alt="GitHub Statistics"
 />
 
 <br/><br/>
 
 <img
-src="./assets/observatory/streak.svg"
+src="https://github-readme-streak-stats.herokuapp.com/?user=tanvi2110&"
 width="75%"
-alt="GitHub contribution streak"
+alt="GitHub Contribution Streak"
 />
 
 <br/>
 
-<sub>DATA SOURCE: GITHUB API // AUTOMATED REFRESH EVERY 6 HOURS</sub>
+<sub>DATA SOURCE: GITHUB PROFILE // AUTOMATICALLY UPDATED</sub>
 
 </div>
 
