@@ -1,0 +1,60 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+  <defs>
+    <linearGradient id="border" x1="0" y1="0" x2="1000" y2="440">
+      <stop stop-color="#7865D8"/>
+      <stop offset="1" stop-color="#398EDB"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="996" height="436" rx="14"
+        fill="#0D1020" stroke="url(#border)" stroke-width="1.5"/>
+
+  <!-- Window bar -->
+  <path d="M3 16Q3 3 16 3H984Q997 3 997 16V52H3Z" fill="#171B30"/>
+  <path d="M3 52H997" stroke="#303650"/>
+
+  <circle cx="27" cy="27" r="5" fill="#FF625A"/>
+  <circle cx="47" cy="27" r="5" fill="#FFC04D"/>
+  <circle cx="67" cy="27" r="5" fill="#36C96B"/>
+
+  <text x="500" y="32" text-anchor="middle"
+        font-family="monospace" font-size="13" fill="#AAB5D1">
+    orbital-console / tanvi
+  </text>
+
+  <!-- Small orbital detail -->
+  <circle cx="945" cy="94" r="13" fill="none" stroke="#7865D8" stroke-width="1.5"/>
+  <ellipse cx="945" cy="94" rx="23" ry="8" transform="rotate(-25 945 94)"
+           fill="none" stroke="#7BDFFF" stroke-width="1.2"/>
+  <circle cx="964" cy="85" r="2.5" fill="#7BDFFF"/>
+
+  <!-- Terminal text -->
+  <g font-family="monospace" font-size="16">
+    <text x="38" y="98" fill="#7BDFFF">$ whoami</text>
+    <text x="38" y="127" fill="#E2E8F0">tanvi_dhandhaliya</text>
+
+    <text x="38" y="176" fill="#7BDFFF">$ cat profile.txt</text>
+
+    <text x="38" y="211" fill="#A78BFA">identity</text>
+    <text x="220" y="211" fill="#E2E8F0">Tanvi Dhandhaliya</text>
+
+    <text x="38" y="241" fill="#A78BFA">education</text>
+    <text x="220" y="241" fill="#E2E8F0">B.Tech Information Technology</text>
+
+    <text x="38" y="271" fill="#A78BFA">focus</text>
+    <text x="220" y="271" fill="#E2E8F0">Backend Engineering | Cloud | DevOps</text>
+
+    <text x="38" y="301" fill="#A78BFA">cloud</text>
+    <text x="220" y="301" fill="#E2E8F0">AWS | GCP | Docker</text>
+
+    <text x="38" y="331" fill="#A78BFA">automation</text>
+    <text x="220" y="331" fill="#E2E8F0">Kubernetes | Git | GitHub Actions | CI/CD</text>
+
+    <text x="38" y="361" fill="#A78BFA">backend</text>
+    <text x="220" y="361" fill="#E2E8F0">Java | Spring Boot | Python | FastAPI</text>
+
+    <text x="38" y="402" fill="#7BDFFF">$ current_mission</text>
+    <text x="220" y="402" fill="#A78BFA">Build. Learn. Improve.</text>
+  </g>
+</svg>
