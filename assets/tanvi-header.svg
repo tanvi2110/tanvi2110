@@ -1,0 +1,102 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="390">
+      <stop stop-color="#050914"/>
+      <stop offset=".52" stop-color="#0D1428"/>
+      <stop offset="1" stop-color="#17102C"/>
+    </linearGradient>
+    <linearGradient id="title" x1="210" y1="100" x2="900" y2="190">
+      <stop stop-color="#8CEBFF"/>
+      <stop offset=".48" stop-color="#C2D8FF"/>
+      <stop offset="1" stop-color="#C7A0FF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1200" y2="0">
+      <stop stop-color="#3EE5FF" stop-opacity="0"/>
+      <stop offset=".4" stop-color="#56DFFF"/>
+      <stop offset=".72" stop-color="#AA85FF"/>
+      <stop offset="1" stop-color="#AA85FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow1">
+      <stop stop-color="#236A9B" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#236A9B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2">
+      <stop stop-color="#7846B8" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#7846B8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#8295C0" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="neon">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="390" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="20" fill="url(#grid)"/>
+  <ellipse cx="330" cy="125" rx="320" ry="190" fill="url(#glow1)" filter="url(#blur)"/>
+  <ellipse cx="1010" cy="260" rx="280" ry="190" fill="url(#glow2)" filter="url(#blur)"/>
+
+  <!-- Circuit paths -->
+  <g stroke="#4ACFEB" stroke-opacity=".45" stroke-width="1.4">
+    <path d="M0 72H90L125 107H178"/>
+    <path d="M0 89H75L115 129H145"/>
+    <path d="M1200 68H1110L1075 103H1020"/>
+    <path d="M1200 91H1135L1090 136H1055"/>
+    <path d="M0 306H100L130 276H165"/>
+    <path d="M1200 310H1100L1070 280H1030"/>
+  </g>
+  <g fill="#78E9FF" filter="url(#neon)">
+    <circle cx="178" cy="107" r="3"/>
+    <circle cx="145" cy="129" r="2.5"/>
+    <circle cx="1020" cy="103" r="3"/>
+    <circle cx="1055" cy="136" r="2.5"/>
+    <circle cx="165" cy="276" r="3"/>
+    <circle cx="1030" cy="280" r="3"/>
+  </g>
+
+  <!-- Side system indicators -->
+  <g font-family="monospace" font-size="10" letter-spacing="2" fill="#6688AE">
+    <text x="46" y="47">TANVI.SYS // PORTFOLIO</text>
+    <text x="920" y="47">NODE_001 / INDIA</text>
+    <text x="46" y="355">SYS.INIT / BACKEND / CLOUD / DEVOPS</text>
+    <text x="965" y="355">BUILD 2026.12</text>
+  </g>
+
+  <g stroke="#6BDBF2" stroke-opacity=".45">
+    <path d="M46 59H280"/>
+    <path d="M920 59H1154"/>
+    <path d="M46 337H1154"/>
+  </g>
+
+  <!-- Main identity -->
+  <g text-anchor="middle">
+    <text x="600" y="139" fill="#DDEAFF" font-family="monospace" font-size="13" letter-spacing="6">
+      HELLO, I'M
+    </text>
+    <text x="600" y="202" fill="url(#title)" font-family="Arial, Helvetica, sans-serif"
+          font-size="53" font-weight="800" letter-spacing="1">
+      TANVI DHANDHALIYA
+    </text>
+    <text x="600" y="246" fill="#A7DFFF" font-family="monospace"
+          font-size="20" font-weight="600" letter-spacing="4">
+      BACKEND + DEVOPS ENGINEER
+    </text>
+    <text x="600" y="282" fill="#A2ADC9" font-family="monospace" font-size="13">
+      Engineering reliable systems // Automating what matters
+    </text>
+  </g>
+
+  <!-- Terminal cursor -->
+  <rect x="1002" y="268" width="9" height="17" rx="1" fill="#C6A3FF"/>
+  <g stroke="url(#line)" stroke-width="2" filter="url(#neon)">
+    <path d="M205 316H995"/>
+  </g>
+  <circle cx="205" cy="316" r="3" fill="#65E6FF"/>
+  <circle cx="995" cy="316" r="3" fill="#C5A0FF"/>
+</svg>
