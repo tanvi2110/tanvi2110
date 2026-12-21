@@ -10,8 +10,8 @@
 <a href="https://github.com/tanvi2110?tab=followers">
 <img src="https://img.shields.io/github/followers/tanvi2110?style=for-the-badge&color=8A2BE2&labelColor=0B1020&label=FOLLOWERS"/>
 </a>
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00C896?style=for-the-badge&logo=statuspage&logoColor=white"/>
-<img src="https://img.shields.io/badge/FOCUS-BACKEND%20%2B%20DEVOPS-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/STATUS-BUILDING%20%26%20LEARNING-193D3A?style=for-the-badge&logo=statuspage&logoColor=9CEBDD"/>
+<img src="https://img.shields.io/badge/FOCUS-BACKEND%20%2B%20DEVOPS-292044?style=for-the-badge&logo=github&logoColor=CDB8FF"/>
 
 </div>
 
@@ -22,13 +22,13 @@
 ## ◈ ACCESS POINTS
 
 <a href="https://github.com/tanvi2110?tab=repositories">
-<img src="https://img.shields.io/badge/01-REPOSITORIES-101B35?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/01-REPOSITORIES-14283D?style=for-the-badge&logo=github&logoColor=9DE8FF"/>
 </a>
 <a href="#tech-matrix">
-<img src="https://img.shields.io/badge/02-TECH_MATRIX-21133D?style=for-the-badge&logo=codefactor&logoColor=D7A5FF"/>
+<img src="https://img.shields.io/badge/02-TECH_MATRIX-211B38?style=for-the-badge&logo=codefactor&logoColor=CBB5FF"/>
 </a>
 <a href="#contribution-matrix">
-<img src="https://img.shields.io/badge/03-ACTIVITY-101B35?style=for-the-badge&logo=githubactions&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/03-ACTIVITY-211B38?style=for-the-badge&logo=githubactions&logoColor=CBB5FF"/>
 </a>
 
 </div>
@@ -37,47 +37,25 @@
 
 ## ◈ SYSTEM PROFILE
 
-<p align="center">
-  <sub>IDENTITY CONFIGURATION // TERRAFORM HCL</sub>
-</p>
+<div align="center">
 
-```hcl
-locals {
-  developer = {
-    name       = "Tanvi Dhandhaliya"
-    role       = "Aspiring Backend & DevOps Engineer"
-    education  = "B.Tech Information Technology"
-    status     = "Building & Learning"
-  }
+<img src="https://img.shields.io/badge/IDENTITY-TANVI%20DHANDHALIYA-101B35?style=for-the-badge&labelColor=080D19&color=101B35"/>
 
-  cloud_infrastructure = [
-    "AWS",
-    "Google Cloud",
-    "Docker",
-    "Terraform"
-  ]
+<br/>
 
-  engineering_stack = {
-    backend = ["Java", "Spring Boot", "Python", "FastAPI"]
-    cicd    = ["Git", "GitHub Actions"]
-    data    = ["MySQL", "PostgreSQL", "MongoDB"]
-  }
+<img src="https://img.shields.io/badge/ROLE-BACKEND%20%26%20DEVOPS-14283D?style=for-the-badge&labelColor=080D19&color=14283D"/>
 
-  current_focus = [
-    "Cloud Architecture",
-    "DevOps Automation",
-    "CI/CD Pipelines",
-    "Infrastructure as Code",
-    "Backend Engineering"
-  ]
+<br/><br/>
 
-  philosophy = "Build. Automate. Deploy. Improve."
-}
-```
+<img src="https://img.shields.io/badge/CLOUD%20INFRASTRUCTURE-AWS-211B38?style=flat-square&logo=amazonaws&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/AUTOMATION-CI%2FCD-211B38?style=flat-square&logo=githubactions&logoColor=BD93F9"/>
+<img src="https://img.shields.io/badge/ENGINEERING-BACKEND-211B38?style=flat-square&logo=code&logoColor=00E5FF"/>
 
-I'm an Information Technology undergraduate interested in backend engineering, cloud infrastructure and automation.
+<br/><br/>
 
-Exploring how applications are built, deployed, scaled and maintained through modern development and DevOps tools.
+<sub>INFORMATION TECHNOLOGY UNDERGRADUATE // BUILDING THE FUTURE</sub>
+
+</div>
 
 ---
 
@@ -150,16 +128,16 @@ Exploring how applications are built, deployed, scaled and maintained through mo
 <div align="center">
 
 <a href="https://www.linkedin.com/in/tanvi-dhandhaliya-a1a276349/">
-<img src="https://img.shields.io/badge/LINKEDIN-101B35?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/LINKEDIN-101B30?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
 </a>
 <a href="mailto:tanvi21cjs@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-21133D?style=for-the-badge&logo=gmail&logoColor=BD93F9"/>
+<img src="https://img.shields.io/badge/EMAIL-101B30?style=for-the-badge&logo=gmail&logoColor=BD93F9"/>
 </a>
 
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D19,50:241044,100:080D19&height=120&section=footer" width="100%"/>
 
-<sub> TANVI SYSTEMS // END OF TRANSMISSION </sub>
+<sub>TANVI SYSTEMS // END OF TRANSMISSION</sub>
 
 </div>
