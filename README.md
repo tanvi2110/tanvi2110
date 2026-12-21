@@ -1,26 +1,225 @@
-<h1 align="center">Hello , I'm TANVI DHANDHALIYA</h1>
-<h3 align="center">Cloud Explorer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tanvi2110&label=Profile%20views&color=0e75b6&style=flat" alt="tanvi2110" /> </p>
+<!-- ================= HEADER ================= -->
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tanvi2110" alt="tanvi2110" /></a> </p>
+<div align="center">
 
-- 🌱 I’m currently learning **AWS and GCP services**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:171C35,100:312E81&height=200&section=header&text=TANVI%20DHANDHALIYA&fontSize=42&fontColor=E2E8F0&fontAlignY=38&desc=Cloud%20%7C%20AI%20Automation%20%7C%20Backend%20Development&descAlignY=60&descSize=16" width="100%"/>
 
-- 💬 Ask me about **Ai automation and Springboot**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=600&lines=Exploring+Cloud+and+Infrastructure;Building+AI-powered+Applications;Learning+AWS+%26+Google+Cloud;Turning+Ideas+Into+Working+Solutions" alt="Typing SVG" />
 
-- 📫 How to reach me **tanvi21cjs@gmail.com**
+<br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/tanvi-dhandhaliya-a1a276349" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/tanvi-dhandhaliya-a1a276349" height="30" width="40" /></a>
+<a href="https://github.com/tanvi2110">
+<img src="https://komarev.com/ghpvc/?username=tanvi2110&style=for-the-badge&color=312E81&label=PROFILE+VIEWS"/>
+</a>
+
+<a href="https://github.com/tanvi2110?tab=followers">
+<img src="https://img.shields.io/github/followers/tanvi2110?style=for-the-badge&color=0E7490&labelColor=0B1020"/>
+</a>
+
+</div>
+
+---
+
+## 👩🏻‍💻 About Me
+
+Hi! I'm **Tanvi Dhandhaliya**, a Computer Engineering undergraduate passionate about building technology-driven solutions and exploring modern cloud ecosystems.
+
+- 🎓 B.Tech IT Undergraduate | GCET
+- ☁️ Exploring AWS, GCP and Cloud Infrastructure
+- ⚙️ Interested in Cloud Computing, DevOps and Automation
+- 🤖 Working with AI Automation and Backend Development
+- 🏆 Robofest 6.0 Grand Finale Finalist
+- 🌱 Currently strengthening my knowledge of Cloud Architecture and DSA
+- 💡 Interested in building scalable, practical and impactful solutions
+
+**My goal:** To build reliable cloud-based systems and intelligent applications while continuously growing as a technology professional.
+
+---
+
+## 🧭 Current Focus
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Cloud & Infrastructure
+
+- AWS Services
+- Google Cloud Platform
+- Cloud Architecture
+- VPC & Networking
+- Docker & Containerization
+- Linux
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Development & Automation
+
+- Python
+- Java & Spring Boot
+- FastAPI
+- AI Automation
+- REST APIs
+- Database Management
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Technology Stack
+
+### ☁️ Cloud & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,linux,git&theme=dark" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+### 💻 Programming Languages
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tanvi2110&show_icons=true&theme=dark&locale=en&layout=compact" alt="tanvi2110" /></p>
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js&theme=dark" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&locale=en" alt="tanvi2110" /></p>
+### ⚙️ Backend & Frameworks
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tanvi2110&" alt="tanvi2110" /></p>
+<p>
+<img src="https://skillicons.dev/icons?i=spring,fastapi,html,css&theme=dark" />
+</p>
+
+### 🗄️ Databases & Developer Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,postman,github&theme=dark" />
+</p>
+
+### 🧠 AI & Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌾 AgriFlow
+
+AI-powered agricultural recommendation platform.
+
+- Java & Spring Boot
+- Python & FastAPI
+- PostgreSQL
+- Docker
+- Machine Learning
+
+</td>
+<td width="50%" valign="top">
+
+### ☁️ AWS VPC Peering
+
+Cloud networking project connecting isolated AWS environments.
+
+- Amazon VPC
+- Public & Private Subnets
+- EC2
+- Route Tables
+- Secure Networking
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Autonomous Maze Solving Robot
+
+Robofest 5.0 Finalist project.
+
+- Algorithm Development
+- Problem Solving
+- Technical Documentation
+
+</td>
+<td width="50%" valign="top">
+
+### 🌍 EcoSphere
+
+ESG-focused hackathon project.
+
+- React
+- TypeScript
+- Node.js
+- PostgreSQL
+- Prisma
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏆 Achievements & Recognition
+
+- 🥇 All India Rank 1 — Robofest 6.0 Grand Finale Selection
+- 🏆 Robofest 5.0 Finalist — Team Evokers
+- 🥉 GCET SSIP Exhibition — 3rd Place
+- 🚀 Odoo Hackathon 2026 — EcoSphere Finalist
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanvi2110&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=C9D1D9"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=tanvi2110&theme=tokyonight&hide_border=true&background=0B1020&ring=A78BFA&fire=67E8F9&currStreakLabel=67E8F9"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tanvi2110&bg_color=0B1020&color=67E8F9&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/tanvi-dhandhaliya-a1a276349">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:tanvi21cjs@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/tanvi2110">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### ✨ Always Learning. Always Building.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:171C35,100:0B1020&height=110&section=footer" width="100%"/>
+
+</div>
