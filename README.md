@@ -39,45 +39,7 @@
 ## MISSION PROFILE
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/IDENTITY-TANVI%20DHANDHALIYA-171A38?style=for-the-badge&labelColor=080B1A&color=171A38"/>
-<img src="https://img.shields.io/badge/CLASS-IT%20UNDERGRADUATE-25204C?style=for-the-badge&labelColor=080B1A&color=25204C"/>
-
-<br/><br/>
-
-### Exploring the intersection of Cloud, Backend & Automation.
-
-<p align="center">
-Building my path through backend engineering, cloud infrastructure and intelligent automation.
-I enjoy understanding how systems work, connecting technologies and turning ideas into practical solutions.
-</p>
-
-<br/>
-
-<table>
-<tr>
-<td align="center" width="33%">
-<b>01 / CLOUD SYSTEMS</b>
-<br/><br/>
-AWS · GCP · Docker
-</td>
-<td align="center" width="33%">
-<b>02 / ENGINEERING</b>
-<br/><br/>
-Backend · APIs · Databases
-</td>
-<td align="center" width="33%">
-<b>03 / AUTOMATION</b>
-<br/><br/>
-CI/CD · AI Integration
-</td>
-</tr>
-</table>
-
-<br/>
-
-<sub>MISSION: LEARN CONTINUOUSLY · BUILD PRACTICALLY · EXPLORE BEYOND LIMITS</sub>
-
+<img src="./assets/mission-profile.svg" width="100%" alt="Tanvi Dhandhaliya — Orbital Console Mission Profile"/>
 </div>
 
 ---
@@ -90,21 +52,19 @@ CI/CD · AI Integration
 
 **CLOUD & INFRASTRUCTURE**
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=aws,gcp&theme=dark"/>
 
-<br/><br/>
+**DEVOPS & ORCHESTRATION**
 
-**VERSION CONTROL & CI/CD**
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark"/>
+**VERSION CONTROL**
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=git,github&theme=dark"/>
 
 **BACKEND ENGINEERING**
 
 <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi&theme=dark"/>
-
-<br/><br/>
 
 **DATABASES & API TOOLS**
 
@@ -125,10 +85,9 @@ CI/CD · AI Integration
 <br/><br/>
 
 <img src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&include_all_commits=true&hide_border=true&bg_color=080B1A&title_color=B9A5FF&icon_color=8EDFFF&text_color=DDE7FF&rank_icon=github" width="49%"/>
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanvi2110&layout=compact&hide_border=true&bg_color=080B1A&title_color=B9A5FF&text_color=DDE7FF" width="49%"/>
 
-<br/><br/>
+<br/>
 
 <img src="https://streak-stats.demolab.com?user=tanvi2110&hide_border=true&background=080B1A&ring=8EDFFF&fire=B9A5FF&currStreakLabel=B9A5FF&sideLabels=DDE7FF&dates=8495B5&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%"/>
 
