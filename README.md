@@ -6,7 +6,7 @@
 <br/>
 
 <a href="https://github.com/tanvi2110">
-<img src="https://komarev.com/ghpvc/?username=tanvi2110&style=for-the-badge&color=243B5A&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=tanvi2110&style=for-the-badge&color=243B5A&label=PROFILE+VIEWS"/>
 </a>
 <a href="https://github.com/tanvi2110?tab=followers">
 <img src="https://img.shields.io/github/followers/tanvi2110?style=for-the-badge&color=243B5A&labelColor=0B1020&label=FOLLOWERS"/>
@@ -14,29 +14,22 @@
 <img src="https://img.shields.io/badge/STATUS-BUILDING%20%26%20LEARNING-193D3A?style=for-the-badge&logo=statuspage&logoColor=9CEBDD"/>
 <img src="https://img.shields.io/badge/FOCUS-BACKEND%20%2B%20DEVOPS-292044?style=for-the-badge&logo=github&logoColor=CDB8FF"/>
 
-<img src="https://img.shields.io/badge/PUBLIC%20REPOSITORIES-LIVE-15283E?style=for-the-badge&logo=github&logoColor=9DE8FF"/>
-<img src="https://img.shields.io/badge/STARS%20EARNED-VIEW%20BELOW-25203D?style=for-the-badge&logo=github&logoColor=D4B9FF"/>
-
 </div>
 
-<br/>
+---
 
 <div align="center">
 
-# ◈ ACCESS POINTS
-
-<img src="./assets/access-points.svg" width="100%" alt="Tanvi System portfolio access portal"/>
-
-<br/>
+## ◈ ACCESS POINTS
 
 <a href="https://github.com/tanvi2110?tab=repositories">
-<img src="https://img.shields.io/badge/01-PROJECTS-14283D?style=for-the-badge&logo=github&logoColor=9DE8FF"/>
+<img src="https://img.shields.io/badge/01-PROJECT_ARCHIVE-14283D?style=for-the-badge&logo=github&logoColor=9DE8FF"/>
 </a>
 <a href="#tech-matrix">
-<img src="https://img.shields.io/badge/02-SKILLS-211B38?style=for-the-badge&logo=codefactor&logoColor=CBB5FF"/>
+<img src="https://img.shields.io/badge/02-TECH_MATRIX-211B38?style=for-the-badge&logo=codefactor&logoColor=CBB5FF"/>
 </a>
 <a href="#contribution-matrix">
-<img src="https://img.shields.io/badge/03-ACTIVITY-211B38?style=for-the-badge&logo=githubactions&logoColor=CBB5FF"/>
+<img src="https://img.shields.io/badge/03-ACTIVITY_FEED-211B38?style=for-the-badge&logo=githubactions&logoColor=CBB5FF"/>
 </a>
 
 </div>
@@ -74,66 +67,148 @@ I enjoy building API-driven applications, experimenting with AI automation and u
 
 ## ◈ SELECTED SYSTEMS
 
-<div align="center">
+<p align="center">
+  <sub>PROJECT ARCHIVE // SELECTED ENGINEERING WORK</sub>
+</p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 / AGRIFLOW
+<div align="center">
 
-AI-powered agricultural recommendation system with a Java backend and a separate Python ML service.
+<img src="https://img.shields.io/badge/01-AI%20%2F%20BACKEND-14283D?style=for-the-badge"/>
+
+### AGRIFLOW
+
+</div>
+
+AI-powered agricultural recommendation platform combining a Java backend with a separate Python ML service.
+
+**CORE STACK**
 
 `JAVA` `SPRING BOOT` `FASTAPI` `POSTGRESQL` `DOCKER`
 
-<a href="https://github.com/tanvi2110/apmagriflow">↗ VIEW SOURCE</a>
+**SYSTEM FOCUS**
+
+- Backend and ML microservice integration
+- REST API communication
+- Database-backed recommendations
+- Containerized development environment
+
+<div align="center">
+
+<a href="https://github.com/tanvi2110/apmagriflow">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-82E8FF?style=for-the-badge&logo=github&logoColor=101B30"/>
+</a>
+
+</div>
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / AWS VPC PEERING
+<div align="center">
 
-Cloud networking lab demonstrating private connectivity between isolated AWS VPC environments.
+<img src="https://img.shields.io/badge/02-CLOUD%20INFRASTRUCTURE-14283D?style=for-the-badge"/>
 
-`AWS` `EC2` `VPC` `ROUTE TABLES` `LINUX`
+### AWS VPC PEERING
 
-<a href="https://github.com/tanvi2110/aws-vpc-peering-lab">↗ VIEW SOURCE</a>
+</div>
+
+A cloud networking lab demonstrating private connectivity between isolated AWS VPC environments.
+
+**CORE STACK**
+
+`AWS` `EC2` `VPC` `LINUX` `NETWORKING`
+
+**SYSTEM FOCUS**
+
+- VPC and subnet configuration
+- Public and private networking
+- Route tables and peering
+- Bastion-host-based access
+
+<div align="center">
+
+<a href="https://github.com/tanvi2110/aws-vpc-peering-lab">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-C4A5FF?style=for-the-badge&logo=github&logoColor=101B30"/>
+</a>
+
+</div>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03 / MAZE SOLVER
+<div align="center">
 
-Java-based maze-solving project focused on algorithmic problem solving.
+<img src="https://img.shields.io/badge/03-ALGORITHMIC%20ENGINEERING-14283D?style=for-the-badge"/>
+
+### MAZE SOLVER
+
+</div>
+
+A Java-based maze-solving project focused on algorithmic problem solving and navigation logic.
+
+**CORE STACK**
 
 `JAVA` `ALGORITHMS` `LOGIC`
 
-<a href="https://github.com/tanvi2110/maze-solving-game-java">↗ VIEW SOURCE</a>
+**SYSTEM FOCUS**
+
+- Maze navigation
+- Problem decomposition
+- Algorithm implementation
+
+<div align="center">
+
+<a href="https://github.com/tanvi2110/maze-solving-game-java">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-82E8FF?style=for-the-badge&logo=github&logoColor=101B30"/>
+</a>
+
+</div>
 
 </td>
 <td width="50%" valign="top">
 
-### 04 / MORE EXPERIMENTS
+<div align="center">
 
-Explore my other software experiments, prototypes and repositories.
+<img src="https://img.shields.io/badge/04-EXPERIMENTAL%20LAB-14283D?style=for-the-badge"/>
 
-`PYTHON` `DEVELOPMENT` `EXPERIMENTS`
+### DEVELOPMENT LAB
 
-<a href="https://github.com/tanvi2110?tab=repositories">↗ EXPLORE ALL REPOSITORIES</a>
+</div>
+
+A collection of smaller experiments, prototypes and coding projects.
+
+**CORE STACK**
+
+`PYTHON` `JAVA` `SOFTWARE DEVELOPMENT`
+
+**SYSTEM FOCUS**
+
+- Programming experiments
+- Logic building
+- Application prototypes
+
+<div align="center">
+
+<a href="https://github.com/tanvi2110?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOS-C4A5FF?style=for-the-badge&logo=github&logoColor=101B30"/>
+</a>
+
+</div>
 
 </td>
 </tr>
 </table>
 
-</div>
-
 ---
 
-## ◈ TECH MATRIX
-
 <a id="tech-matrix"></a>
+
+## ◈ TECH MATRIX
 
 <div align="center">
 
@@ -167,6 +242,10 @@ Explore my other software experiments, prototypes and repositories.
 
 ## ◈ SYSTEM TELEMETRY
 
+<p align="center">
+  <sub>GITHUB ANALYTICS // LIVE PROFILE DATA</sub>
+</p>
+
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=tanvi2110&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1020&title_color=82E8FF&icon_color=C4A5FF&text_color=DCE7F8&rank_icon=github" width="49%"/>
@@ -176,6 +255,16 @@ Explore my other software experiments, prototypes and repositories.
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=tanvi2110&hide_border=true&background=0B1020&ring=82E8FF&fire=C4A5FF&currStreakLabel=82E8FF&sideLabels=DCE7F8&dates=8495B5&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%"/>
+
+</div>
+
+---
+
+## ◈ CONTRIBUTION SNAKE
+
+<div align="center">
+
+<sub>CONTRIBUTION ACTIVITY // ANIMATION WILL BE CONNECTED NEXT</sub>
 
 </div>
 
