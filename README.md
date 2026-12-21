@@ -38,25 +38,28 @@
 
 ## ◈ SYSTEM PROFILE
 
-```yaml
-name: Tanvi Dhandhaliya
-role: Aspiring Backend + DevOps Engineer
-education: B.Tech Information Technology
+# SYSTEM PROFILE // DEVOPS CONFIGURATION
 
-interests:
-  - Backend Engineering
-  - Cloud Infrastructure
-  - AWS & Google Cloud
-  - DevOps & CI/CD
-  - AI Automation & LLM Integration
+developer:
+  name: Tanvi Dhandhaliya
+  role: Aspiring Backend & DevOps Engineer
+  education: B.Tech Information Technology
 
-currently_learning:
+runtime:
+  cloud: [AWS, Google Cloud]
+  containerization: Docker
+  ci_cd: GitHub Actions
+  backend: [Java, Spring Boot, Python, FastAPI]
+  databases: [MySQL, PostgreSQL, MongoDB]
+
+learning:
   - Cloud Architecture
-  - Containerization
-  - Infrastructure Automation
-  - Data Structures & Algorithms
+  - DevOps Automation
+  - CI/CD Pipelines
+  - Infrastructure as Code
+  - Backend Engineering
 
-philosophy: "Build. Automate. Improve."
+deployment_status: "BUILDING & LEARNING"
 ```
 
 I'm an Information Technology undergraduate interested in backend engineering, cloud infrastructure and automation.
