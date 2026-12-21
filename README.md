@@ -39,7 +39,7 @@
 ## MISSION PROFILE
 
 <div align="center">
-<img src="./assets/mission-profile.svg" width="100%" alt="Tanvi Dhandhaliya — Orbital Console Mission Profile"/>
+<img src="./assets/mission-profile.svg" width="100%" alt="Mission Profile"/>
 </div>
 
 ---
@@ -100,6 +100,10 @@
 <div align="center">
 
 <sub>TRACKING EVERY CONTRIBUTION // ORBIT IN PROGRESS</sub>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/tanvi2110/tanvi2110/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
 
 </div>
 
