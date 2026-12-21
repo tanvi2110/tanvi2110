@@ -6,7 +6,7 @@
 <br/>
 
 <a href="https://github.com/tanvi2110">
-<img src="https://komarev.com/ghpvc/?username=tanvi2110&style=for-the-badge&color=243B5A&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=tanvi2110&style=for-the-badge&color=243B5A&label=PROFILE+VIEWS"/>
 </a>
 <a href="https://github.com/tanvi2110?tab=followers">
 <img src="https://img.shields.io/github/followers/tanvi2110?style=for-the-badge&color=243B5A&labelColor=0B1020&label=FOLLOWERS"/>
@@ -14,26 +14,19 @@
 <img src="https://img.shields.io/badge/STATUS-BUILDING%20%26%20LEARNING-193D3A?style=for-the-badge&logo=statuspage&logoColor=9CEBDD"/>
 <img src="https://img.shields.io/badge/FOCUS-BACKEND%20%2B%20DEVOPS-292044?style=for-the-badge&logo=github&logoColor=CDB8FF"/>
 
-<img src="https://img.shields.io/badge/PUBLIC%20REPOSITORIES-LIVE-15283E?style=for-the-badge&logo=github&logoColor=9DE8FF"/>
-<img src="https://img.shields.io/badge/STARS%20EARNED-VIEW%20ANALYTICS-25203D?style=for-the-badge&logo=github&logoColor=D4B9FF"/>
-
 </div>
 
-<br/>
+---
 
 <div align="center">
 
-# ◈ ACCESS POINTS
-
-<img src="./assets/access-points.svg" width="100%" alt="Tanvi System portfolio access portal"/>
-
-<br/>
+## ◈ ACCESS POINTS
 
 <a href="https://github.com/tanvi2110?tab=repositories">
-<img src="https://img.shields.io/badge/01-PROJECTS-14283D?style=for-the-badge&logo=github&logoColor=9DE8FF"/>
+<img src="https://img.shields.io/badge/01-REPOSITORIES-14283D?style=for-the-badge&logo=github&logoColor=9DE8FF"/>
 </a>
 <a href="#tech-matrix">
-<img src="https://img.shields.io/badge/02-SKILLS-211B38?style=for-the-badge&logo=codefactor&logoColor=CBB5FF"/>
+<img src="https://img.shields.io/badge/02-TECH_MATRIX-211B38?style=for-the-badge&logo=codefactor&logoColor=CBB5FF"/>
 </a>
 <a href="#contribution-matrix">
 <img src="https://img.shields.io/badge/03-ACTIVITY-211B38?style=for-the-badge&logo=githubactions&logoColor=CBB5FF"/>
@@ -66,80 +59,9 @@ currently_learning:
 philosophy: "Build. Automate. Improve."
 ```
 
-I'm an Information Technology undergraduate interested in engineering reliable backend systems and exploring cloud infrastructure.
+I'm an Information Technology undergraduate interested in backend engineering, cloud infrastructure and automation.
 
-I enjoy working with development tools, building API-driven applications, experimenting with AI automation and understanding how modern applications are deployed and maintained.
-
----
-
-## ◈ SELECTED SYSTEMS
-
-<p align="center">
-  <sub>DEPLOYED IDEAS // ENGINEERING EXPERIMENTS</sub>
-</p>
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/01-BACKEND%20SYSTEM-14283D?style=for-the-badge"/>
-
-### AGRIFLOW
-
-<sub>AI · BACKEND · AUTOMATION</sub>
-
-<a href="https://github.com/tanvi2110/apmagriflow">
-<img src="https://img.shields.io/badge/OPEN%20NODE-82E8FF?style=for-the-badge&logo=github&logoColor=101B30"/>
-</a>
-
-</td>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/02-CLOUD%20LAB-211B38?style=for-the-badge"/>
-
-### VPC PEERING
-
-<sub>AWS · CLOUD · NETWORKING</sub>
-
-<a href="https://github.com/tanvi2110/aws-vpc-peering-lab">
-<img src="https://img.shields.io/badge/OPEN%20NODE-C4A5FF?style=for-the-badge&logo=github&logoColor=101B30"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/03-ALGORITHM%20LAB-14283D?style=for-the-badge"/>
-
-### MAZE SOLVER
-
-<sub>JAVA · ALGORITHMS · LOGIC</sub>
-
-<a href="https://github.com/tanvi2110/maze-solving-game-java">
-<img src="https://img.shields.io/badge/OPEN%20NODE-82E8FF?style=for-the-badge&logo=github&logoColor=101B30"/>
-</a>
-
-</td>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/04-OTHER%20EXPERIMENTS-211B38?style=for-the-badge"/>
-
-### MORE IN THE LAB
-
-<sub>PROTOTYPES · IDEAS · BUILDS</sub>
-
-<a href="https://github.com/tanvi2110?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL-C4A5FF?style=for-the-badge&logo=github&logoColor=101B30"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-</div>
+I enjoy exploring development tools, building software systems and understanding how applications are deployed and maintained.
 
 ---
 
@@ -201,7 +123,7 @@ I enjoy working with development tools, building API-driven applications, experi
 
 <div align="center">
 
-<sub>CONTRIBUTION ACTIVITY // ANIMATION COMING NEXT</sub>
+<sub>CONTRIBUTION ACTIVITY // ANIMATION TO BE ACTIVATED</sub>
 
 </div>
 
