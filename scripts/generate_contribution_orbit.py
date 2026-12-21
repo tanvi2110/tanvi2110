@@ -18,6 +18,12 @@ QUERY = """
 query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
     contributionsCollection(from: $from, to: $to) {
+      restrictedContributionsCount
+      hasAnyRestrictedContributions
+      totalCommitContributions
+      totalIssueContributions
+      totalPullRequestContributions
+      totalPullRequestReviewContributions
       contributionCalendar {
         totalContributions
         weeks {
@@ -67,7 +73,8 @@ def fetch_contributions():
     if not user:
         raise RuntimeError("GitHub user data was not returned.")
 
-    calendar = user["contributionsCollection"]["contributionCalendar"]
+    collection = user["contributionsCollection"]
+    calendar = collection["contributionCalendar"]
 
     days = []
 
@@ -86,9 +93,27 @@ def fetch_contributions():
     if not days:
         raise RuntimeError("GitHub returned an empty contribution calendar.")
 
-    total = sum(day["count"] for day in days)
+    daily_total = sum(day["count"] for day in days)
+    calendar_total = calendar["totalContributions"]
 
-    return days, total
+    print("\n--- GITHUB CONTRIBUTION DIAGNOSTICS ---")
+    print(f"Calendar total: {calendar_total}")
+    print(f"Sum of daily contributions: {daily_total}")
+    print(f"Private/restricted contributions: {collection['restrictedContributionsCount']}")
+    print(f"Has restricted contributions: {collection['hasAnyRestrictedContributions']}")
+    print(f"Commit contributions: {collection['totalCommitContributions']}")
+    print(f"Issue contributions: {collection['totalIssueContributions']}")
+    print(f"Pull request contributions: {collection['totalPullRequestContributions']}")
+    print(f"Review contributions: {collection['totalPullRequestReviewContributions']}")
+    print("----------------------------------------\n")
+
+    if daily_total != calendar_total:
+        raise RuntimeError(
+            f"Daily total ({daily_total}) does not match "
+            f"GitHub calendar total ({calendar_total})."
+        )
+
+    return days, calendar_total
 
 
 def star_color(count):
@@ -156,7 +181,7 @@ def generate_svg(days, total):
         'TOTAL CONTRIBUTIONS</text>'
     ]
 
-    # Draw the actual GitHub contribution days.
+    # Draw GitHub contribution days.
     for item in days:
         day_date = date.fromisoformat(item["date"])
         count = item["count"]
@@ -186,7 +211,7 @@ def generate_svg(days, total):
                 f'r="2.5" fill="{color}" opacity=".55"/>'
             )
 
-    # Astronaut spacecraft orbit.
+    # Animated spacecraft.
     svg.append("""
     <path id="orbitPath"
       d="M 50 165 C 50 65, 1050 65, 1050 165
