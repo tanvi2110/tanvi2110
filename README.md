@@ -142,3 +142,18 @@ I enjoy working with development tools, building API-driven applications, experi
 <sub> TANVI SYSTEMS // END OF TRANSMISSION </sub>
 
 </div>
+<h2 align="center">⌁ ACCESS POINTS</h2>
+
+<p align="center">
+  <a href="https://github.com/tanvi2110?tab=repositories">
+    PROJECTS
+  </a>
+  &nbsp; ◈ &nbsp;
+  <a href="#tech-matrix">
+    TECH MATRIX
+  </a>
+  &nbsp; ◈ &nbsp;
+  <a href="#contribution-matrix">
+    ACTIVITY
+  </a>
+</p>
