@@ -112,7 +112,49 @@ def generate_svg(weeks, total):
                 svg.append(
                     f'<circle cx="{x + cell/2}" cy="{y + cell/2}" r="2.5" fill="{color}" opacity=".55"/>'
                 )
+    # Animated astronaut travelling around the contribution orbit
+    svg.append("""
+        <path id="astronaut-orbit"
+              d="M 75 165 C 75 85, 1025 85, 1025 165
+                 C 1025 245, 75 245, 75 165"
+              fill="none" stroke="none"/>
 
+        <g>
+            <animateMotion
+                dur="24s"
+                repeatCount="indefinite"
+                rotate="auto">
+                <mpath href="#astronaut-orbit"/>
+            </animateMotion>
+
+            <!-- Spaceship -->
+            <path d="M -15 0 Q -8 -11 7 -7
+                     L 15 0 L 7 7 Q -8 11 -15 0"
+                  fill="#B9B4FF"
+                  stroke="#E8E4FF"
+                  stroke-width="1.2"/>
+
+            <!-- Cockpit -->
+            <circle cx="2" cy="0" r="4"
+                    fill="#91DFFF"/>
+
+            <!-- Astronaut helmet -->
+            <circle cx="-7" cy="0" r="4.5"
+                    fill="#F4C9E8"
+                    stroke="#FFFFFF"
+                    stroke-width="1"/>
+
+            <circle cx="-7" cy="0" r="2"
+                    fill="#26324F"/>
+
+            <!-- Engine glow -->
+            <path d="M -15 -3 L -21 0 L -15 3"
+                  fill="#91DFFF"
+                  opacity=".9"/>
+        </g>
+    """)
+
+  
     svg.extend([
         '<text x="75" y="260" fill="#91DFFF" font-size="10" font-family="monospace">LESS ACTIVITY</text>',
         '<circle cx="190" cy="256" r="4" fill="#26324F"/>',
