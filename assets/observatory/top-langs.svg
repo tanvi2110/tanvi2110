@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="245" viewBox="0 0 520 245">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220">
 
         <defs>
           <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#080B1A"/>
-            <stop offset="100%" stop-color="#202447"/>
+            <stop offset="0%" stop-color="#0D1117"/>
+            <stop offset="100%" stop-color="#161B2D"/>
           </linearGradient>
           <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
             <stop offset="0%" stop-color="#8EDFFF"/>
@@ -11,21 +11,19 @@
           </linearGradient>
         </defs>
         
-<rect width="100%" height="100%" rx="16" fill="url(#background)"/>
-<circle cx="92%" cy="0" r="100" fill="none" stroke="#8EDFFF" opacity=".07"/>
-<circle cx="92%" cy="0" r="76" fill="none" stroke="#B9A5FF" opacity=".08"/>
-<text x="25" y="34" fill="#DDE7FF" font-size="17" font-family="monospace" letter-spacing="2">LANGUAGE CONSTELLATION</text>
-<text x="25" y="54" fill="#8EDFFF" font-size="9" font-family="monospace" letter-spacing="1.5">CODE DISTRIBUTION // OWNED PUBLIC REPOSITORIES</text>
-<text x="25" y="87" fill="#DDE7FF" font-family="monospace" font-size="11">Python</text>
-<rect x="165" y="76" width="265" height="9" rx="4" fill="#26324F"/>
-<rect x="165" y="76" width="236.36" height="9" rx="4" fill="#8EDFFF"/>
-<text x="490" y="87" fill="#8495B5" text-anchor="end" font-family="monospace" font-size="10">89.2%</text>
-<text x="25" y="112" fill="#DDE7FF" font-family="monospace" font-size="11">Java</text>
-<rect x="165" y="101" width="265" height="9" rx="4" fill="#26324F"/>
-<rect x="165" y="101" width="24.54" height="9" rx="4" fill="#B9A5FF"/>
-<text x="490" y="112" fill="#8495B5" text-anchor="end" font-family="monospace" font-size="10">9.3%</text>
-<text x="25" y="137" fill="#DDE7FF" font-family="monospace" font-size="11">Dockerfile</text>
-<rect x="165" y="126" width="265" height="9" rx="4" fill="#26324F"/>
-<rect x="165" y="126" width="4.10" height="9" rx="4" fill="#B9A5FF"/>
-<text x="490" y="137" fill="#8495B5" text-anchor="end" font-family="monospace" font-size="10">1.5%</text>
+<rect width="100%" height="100%" rx="12" fill="url(#background)" stroke="#30363D"/>
+<text x="25" y="34" fill="#E6EDF3" font-size="17" font-family="Arial, sans-serif" font-weight="600">Most Used Languages</text>
+<text x="25" y="55" fill="#8B949E" font-size="10" font-family="Arial, sans-serif">Language distribution // Owned public repositories</text>
+<rect x="25.00" y="76" width="419.21" height="10" fill="#8EDFFF"/>
+<rect x="444.21" y="76" width="43.52" height="10" fill="#B9A5FF"/>
+<rect x="487.73" y="76" width="7.27" height="10" fill="#B9A5FF"/>
+<circle cx="30" cy="111" r="4" fill="#8EDFFF"/>
+<text x="42" y="115" fill="#E6EDF3" font-family="Arial, sans-serif" font-size="11">Python</text>
+<text x="245" y="115" fill="#8B949E" text-anchor="end" font-family="Arial, sans-serif" font-size="10">89.2%</text>
+<circle cx="275" cy="111" r="4" fill="#B9A5FF"/>
+<text x="287" y="115" fill="#E6EDF3" font-family="Arial, sans-serif" font-size="11">Java</text>
+<text x="490" y="115" fill="#8B949E" text-anchor="end" font-family="Arial, sans-serif" font-size="10">9.3%</text>
+<circle cx="30" cy="151" r="4" fill="#B9A5FF"/>
+<text x="42" y="155" fill="#E6EDF3" font-family="Arial, sans-serif" font-size="11">Dockerfile</text>
+<text x="245" y="155" fill="#8B949E" text-anchor="end" font-family="Arial, sans-serif" font-size="10">1.5%</text>
 </svg>

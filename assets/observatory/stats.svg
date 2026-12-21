@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="245" viewBox="0 0 520 245">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220">
 
         <defs>
           <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#080B1A"/>
-            <stop offset="100%" stop-color="#202447"/>
+            <stop offset="0%" stop-color="#0D1117"/>
+            <stop offset="100%" stop-color="#161B2D"/>
           </linearGradient>
           <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
             <stop offset="0%" stop-color="#8EDFFF"/>
@@ -11,27 +11,25 @@
           </linearGradient>
         </defs>
         
-<rect width="100%" height="100%" rx="16" fill="url(#background)"/>
-<circle cx="92%" cy="0" r="100" fill="none" stroke="#8EDFFF" opacity=".07"/>
-<circle cx="92%" cy="0" r="76" fill="none" stroke="#B9A5FF" opacity=".08"/>
-<text x="25" y="34" fill="#DDE7FF" font-size="17" font-family="monospace" letter-spacing="2">GITHUB STATISTICS</text>
-<text x="25" y="54" fill="#8EDFFF" font-size="9" font-family="monospace" letter-spacing="1.5">ROLLING 365-DAY ACTIVITY // LIVE API DATA</text>
-<rect x="25" y="72" width="140" height="69" rx="9" fill="#10162B" stroke="#293451" stroke-width="1"/>
-<text x="38" y="97" fill="#8495B5" font-family="monospace" font-size="9" letter-spacing="1">CONTRIBUTIONS</text>
-<text x="38" y="124" fill="#FFFFFF" font-family="monospace" font-size="21" font-weight="bold">98</text>
-<rect x="190" y="72" width="140" height="69" rx="9" fill="#10162B" stroke="#293451" stroke-width="1"/>
-<text x="203" y="97" fill="#8495B5" font-family="monospace" font-size="9" letter-spacing="1">COMMITS</text>
-<text x="203" y="124" fill="#FFFFFF" font-family="monospace" font-size="21" font-weight="bold">86</text>
-<rect x="355" y="72" width="140" height="69" rx="9" fill="#10162B" stroke="#293451" stroke-width="1"/>
-<text x="368" y="97" fill="#8495B5" font-family="monospace" font-size="9" letter-spacing="1">PULL REQUESTS</text>
-<text x="368" y="124" fill="#FFFFFF" font-family="monospace" font-size="21" font-weight="bold">2</text>
-<rect x="25" y="153" width="140" height="69" rx="9" fill="#10162B" stroke="#293451" stroke-width="1"/>
-<text x="38" y="178" fill="#8495B5" font-family="monospace" font-size="9" letter-spacing="1">ISSUES</text>
-<text x="38" y="205" fill="#FFFFFF" font-family="monospace" font-size="21" font-weight="bold">0</text>
-<rect x="190" y="153" width="140" height="69" rx="9" fill="#10162B" stroke="#293451" stroke-width="1"/>
-<text x="203" y="178" fill="#8495B5" font-family="monospace" font-size="9" letter-spacing="1">STARS EARNED</text>
-<text x="203" y="205" fill="#FFFFFF" font-family="monospace" font-size="21" font-weight="bold">4</text>
-<rect x="355" y="153" width="140" height="69" rx="9" fill="#10162B" stroke="#293451" stroke-width="1"/>
-<text x="368" y="178" fill="#8495B5" font-family="monospace" font-size="9" letter-spacing="1">PUBLIC REPOS</text>
-<text x="368" y="205" fill="#FFFFFF" font-family="monospace" font-size="21" font-weight="bold">6</text>
+<rect width="100%" height="100%" rx="12" fill="url(#background)" stroke="#30363D"/>
+<text x="25" y="34" fill="#E6EDF3" font-size="17" font-family="Arial, sans-serif" font-weight="600">Tanvi&#x27;s GitHub Stats</text>
+<text x="25" y="55" fill="#8B949E" font-size="10" font-family="Arial, sans-serif">GitHub activity // Rolling 365 days</text>
+<circle cx="30" cy="80" r="3" fill="#8EDFFF"/>
+<text x="41" y="85" fill="#8B949E" font-family="Arial, sans-serif" font-size="10">Total Contributions</text>
+<text x="25" y="114" fill="#B9A5FF" font-family="Arial, sans-serif" font-size="23" font-weight="600">100</text>
+<circle cx="195" cy="80" r="3" fill="#8EDFFF"/>
+<text x="206" y="85" fill="#8B949E" font-family="Arial, sans-serif" font-size="10">Commits</text>
+<text x="190" y="114" fill="#B9A5FF" font-family="Arial, sans-serif" font-size="23" font-weight="600">88</text>
+<circle cx="360" cy="80" r="3" fill="#8EDFFF"/>
+<text x="371" y="85" fill="#8B949E" font-family="Arial, sans-serif" font-size="10">Pull Requests</text>
+<text x="355" y="114" fill="#B9A5FF" font-family="Arial, sans-serif" font-size="23" font-weight="600">2</text>
+<circle cx="30" cy="150" r="3" fill="#8EDFFF"/>
+<text x="41" y="155" fill="#8B949E" font-family="Arial, sans-serif" font-size="10">Issues</text>
+<text x="25" y="184" fill="#B9A5FF" font-family="Arial, sans-serif" font-size="23" font-weight="600">0</text>
+<circle cx="195" cy="150" r="3" fill="#8EDFFF"/>
+<text x="206" y="155" fill="#8B949E" font-family="Arial, sans-serif" font-size="10">Stars Earned</text>
+<text x="190" y="184" fill="#B9A5FF" font-family="Arial, sans-serif" font-size="23" font-weight="600">4</text>
+<circle cx="360" cy="150" r="3" fill="#8EDFFF"/>
+<text x="371" y="155" fill="#8B949E" font-family="Arial, sans-serif" font-size="10">Public Repositories</text>
+<text x="355" y="184" fill="#B9A5FF" font-family="Arial, sans-serif" font-size="23" font-weight="600">6</text>
 </svg>
