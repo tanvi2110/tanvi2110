@@ -39,13 +39,14 @@
 ## MISSION PROFILE
 
 <div align="center">
+
 <img src="./assets/mission-profile.svg" width="100%" alt="Mission Profile"/>
+
 </div>
 
 ---
 
 <a id="technology-constellation"></a>
-
 ## TECHNOLOGY CONSTELLATION
 
 <div align="center">
@@ -73,6 +74,7 @@
 </div>
 
 ---
+
 <a id="observatory-data"></a>
 ## OBSERVATORY DATA
 
@@ -83,29 +85,31 @@
 <br/><br/>
 
 <img
-  src="./assets/observatory/stats.svg"
-  width="49%"
-  alt="GitHub statistics"
+src="./assets/observatory/stats.svg"
+width="49%"
+alt="Custom GitHub statistics"
 />
 <img
-  src="./assets/observatory/top-langs.svg"
-  width="49%"
-  alt="Most used programming languages"
+src="./assets/observatory/top-langs.svg"
+width="49%"
+alt="Custom programming language statistics"
 />
 
 <br/><br/>
 
 <img
-  src="https://streak-stats.demolab.com?user=tanvi2110&hide_border=true&background=080B1A&ring=8EDFFF&fire=B9A5FF&currStreakLabel=B9A5FF&sideLabels=DDE7FF&dates=8495B5&currStreakNum=FFFFFF&sideNums=FFFFFF"
-  width="75%"
-  alt="GitHub contribution streak"
+src="./assets/observatory/streak.svg"
+width="75%"
+alt="Custom GitHub contribution streak"
 />
 
 <br/>
 
-<sub>DATA SOURCE: GITHUB API // REFRESH CYCLE: 6 HOURS</sub>
+<sub>DATA SOURCE: GITHUB API // AUTOMATED REFRESH EVERY 6 HOURS</sub>
 
 </div>
+
+---
 
 ## CONTRIBUTION ORBIT
 
