@@ -1,3 +1,4 @@
+
 name: Update Observatory Data
 
 on:
@@ -25,6 +26,11 @@ jobs:
         run: python scripts/generate_observatory.py
         env:
           GH_TOKEN: ${{ secrets.ORBIT_TOKEN }}
+
+      - name: Copy cards to assets folder
+        run: |
+          mkdir -p assets/observatory
+          cp dist/*.svg assets/observatory/
 
       - name: Commit updated Observatory cards
         run: |
