@@ -85,14 +85,14 @@
 <br/><br/>
 
 <img
-src="./assets/observatory/stats.svg"
-width="49%"
-alt="Custom GitHub statistics"
-/>
-<img
 src="./assets/observatory/top-langs.svg"
 width="49%"
-alt="Custom programming language statistics"
+alt="Top programming languages"
+/>
+<img
+src="./assets/observatory/stats.svg"
+width="49%"
+alt="GitHub statistics"
 />
 
 <br/><br/>
@@ -100,7 +100,7 @@ alt="Custom programming language statistics"
 <img
 src="./assets/observatory/streak.svg"
 width="75%"
-alt="Custom GitHub contribution streak"
+alt="GitHub contribution streak"
 />
 
 <br/>
